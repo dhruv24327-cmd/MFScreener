@@ -1,0 +1,11 @@
+{
+ "asof": "2026-11-17",
+ "rf_code": "101408",
+ "index_proxy": {
+  "Large Cap": "Nifty 50 (UTI Nifty 50 Index Fund; Regular pre-2013, Direct after)",
+  "Mid Cap": "Nifty Midcap 150 (Motilal Oswal Nifty Midcap 150 Index Fund - Direct)",
+  "Small Cap": "Nifty Smallcap 250 (Motilal Oswal Nifty Smallcap 250 Index Fund - Direct)",
+  "Flexi Cap": "Nifty 500 (Motilal Oswal Nifty 500 Index Fund - Direct)",
+  "Multi Cap": "Nifty 500 (Motilal Oswal Nifty 500 Index Fund - Direct)"
+ }
+}

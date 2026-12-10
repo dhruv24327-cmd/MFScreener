@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+data/nav/
+data/raw/
+data/groww/
+data/groww_nav/
+data/wayback/
+data/*_log.txt
+data/universe_before_*.json
+data/validation.json
+data/metrics_long.json
+output/
+handoff/__pycache__/
+handoff/
+data/backup_*/
+probe/
+diag_tmp.py

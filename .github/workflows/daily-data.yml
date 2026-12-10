@@ -1,0 +1,82 @@
+# Builds the web-app data files each day after AMFI publishes NAVs, and publishes them on GitHub Pages.
+# Data URL after the first run: https://<owner>.github.io/<repo>/  (meta.json, app_data.json, funds/<id>.json)
+# One-time setup: Settings > Pages > Source = "GitHub Actions".
+name: Daily fund data
+
+on:
+  schedule:
+    - cron: "15 18 * * *"   # 23:45 IST, after AMFI publishes
+    - cron: "30 1 * * *"    # 07:00 IST, picks up late NAVs
+    - cron: "0 21 * * 6"    # Sunday 02:30 IST: fetch every NAV history again (AMFI back-corrections)
+  workflow_dispatch:          # "Refresh data now" (manual, or from the app's admin button)
+    inputs:
+      full:
+        description: "Fetch every NAV history again"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-data
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore NAV cache
+        uses: actions/cache@v4
+        with:
+          path: data/nav
+          key: nav-${{ github.run_id }}
+          restore-keys: nav-
+
+      - name: Get the published meta.json (for the fund-count gate)
+        run: |
+          mkdir -p output/app
+          curl -fsSL "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/meta.json" \
+            -o output/app/meta.json || rm -f output/app/meta.json
+
+      - name: 1. Fund universe from AMFI
+        working-directory: scripts
+        run: python -u s01_universe.py
+
+      - name: 2. NAV history (daily append, weekly full)
+        working-directory: scripts
+        run: python -u s02_nav.py ${{ (github.event.schedule == '0 21 * * 6' || inputs.full) && '--full' || '' }}
+
+      - name: 3. Metrics, ranks and quality gates
+        working-directory: scripts
+        run: python -u s09_app_export.py   # exit 2 = a gate failed: nothing is published, last good data stays
+
+      - name: Keep fund IDs stable (commit the universe back)
+        run: |
+          git config user.name "fund-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/universe.json data/code_labels.json
+          git diff --cached --quiet || (git commit -m "Update fund universe [skip ci]" && git push)
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: output/app
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

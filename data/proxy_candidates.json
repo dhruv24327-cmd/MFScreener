@@ -1,0 +1,394 @@
+{
+ "MIDCAP150": [
+  {
+   "code": "148807",
+   "name": "Aditya Birla Sun Life Nifty Midcap 150 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "148805",
+   "name": "Aditya Birla Sun Life Nifty Midcap 150 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "153939",
+   "name": "Groww Nifty Midcap 150 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "153953",
+   "name": "Groww Nifty Midcap 150 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "153788",
+   "name": "JioBlackRock Nifty Midcap 150 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "154643",
+   "name": "JioBlackRock Nifty Midcap 150 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "154818",
+   "name": "quant Nifty Midcap 150 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "154819",
+   "name": "quant Nifty Midcap 150 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "153089",
+   "name": "UTI Nifty Midcap 150 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "153088",
+   "name": "UTI Nifty Midcap 150 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "152855",
+   "name": "Bandhan Nifty Midcap 150 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "152856",
+   "name": "Bandhan Nifty Midcap 150 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "153000",
+   "name": "Baroda BNP Paribas Nifty Midcap 150 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "153001",
+   "name": "Baroda BNP Paribas Nifty Midcap 150 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "154014",
+   "name": "DSP Nifty Midcap 150 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "154012",
+   "name": "DSP Nifty Midcap 150 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "151725",
+   "name": "HDFC NIFTY Midcap 150 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "151724",
+   "name": "HDFC NIFTY Midcap 150 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "149389",
+   "name": "ICICI Prudential Nifty Midcap 150 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "149390",
+   "name": "ICICI Prudential Nifty Midcap 150 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "153401",
+   "name": "Kotak Nifty Midcap 150 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "153399",
+   "name": "Kotak Nifty Midcap 150 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "147622",
+   "name": "Motilal Oswal Nifty Midcap 150 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "147621",
+   "name": "Motilal Oswal Nifty Midcap 150 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "148726",
+   "name": "Nippon India Nifty Midcap 150 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "148723",
+   "name": "Nippon India Nifty Midcap 150 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "150673",
+   "name": "SBI Nifty Midcap 150 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "150672",
+   "name": "SBI Nifty Midcap 150 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "153581",
+   "name": "Tata Nifty Midcap 150 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "153580",
+   "name": "Tata Nifty Midcap 150 Index Fund",
+   "plan": "Regular Plan"
+  }
+ ],
+ "NIFTY500": [
+  {
+   "code": "152731",
+   "name": "Axis Nifty 500 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "152730",
+   "name": "Axis Nifty 500 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "154798",
+   "name": "Kotak Nifty 500 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "154799",
+   "name": "Kotak Nifty 500 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "154088",
+   "name": "DSP Nifty 500 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "154090",
+   "name": "DSP Nifty 500 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "153161",
+   "name": "ICICI Prudential Nifty 500 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "153162",
+   "name": "ICICI Prudential Nifty 500 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "147625",
+   "name": "Motilal Oswal Nifty 500 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "147626",
+   "name": "Motilal Oswal Nifty 500 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "152908",
+   "name": "SBI Nifty 500 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "152906",
+   "name": "SBI Nifty 500 Index Fund",
+   "plan": "Regular Plan"
+  }
+ ],
+ "SMALLCAP250": [
+  {
+   "code": "152431",
+   "name": "Groww Nifty Smallcap 250 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "152433",
+   "name": "Groww Nifty Smallcap 250 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "153790",
+   "name": "JioBlackRock Nifty Smallcap 250 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "154634",
+   "name": "JioBlackRock Nifty Smallcap 250 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "152264",
+   "name": "BANDHAN Nifty Smallcap 250 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "152266",
+   "name": "BANDHAN Nifty Smallcap 250 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "154018",
+   "name": "DSP Nifty Smallcap 250 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "154016",
+   "name": "DSP Nifty Smallcap 250 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "150892",
+   "name": "Edelweiss Nifty Smallcap 250 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "150894",
+   "name": "Edelweiss Nifty Smallcap 250 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "151726",
+   "name": "HDFC NIFTY Smallcap 250 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "151727",
+   "name": "HDFC NIFTY Smallcap 250 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "149283",
+   "name": "ICICI Prudential Nifty Smallcap 250 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "149281",
+   "name": "ICICI Prudential Nifty Smallcap 250 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "153223",
+   "name": "Kotak Nifty SmallCap 250 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "153221",
+   "name": "Kotak Nifty SmallCap 250 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "147624",
+   "name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "147623",
+   "name": "Motilal Oswal Nifty Smallcap 250 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "148519",
+   "name": "Nippon India Nifty Smallcap 250 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "148518",
+   "name": "Nippon India Nifty Smallcap 250 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "150677",
+   "name": "SBI Nifty Smallcap 250 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "150676",
+   "name": "SBI Nifty Smallcap 250 Index Fund",
+   "plan": "Regular Plan"
+  }
+ ],
+ "NIFTY100": [
+  {
+   "code": "154822",
+   "name": "quant Nifty 100 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "154823",
+   "name": "quant Nifty 100 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "147666",
+   "name": "Axis Nifty 100 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "147665",
+   "name": "Axis Nifty 100 Index Fund",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "149832",
+   "name": "BANDHAN NIFTY 100 INDEX FUND",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "149833",
+   "name": "BANDHAN NIFTY 100 INDEX FUND",
+   "plan": "Regular Plan"
+  },
+  {
+   "code": "149868",
+   "name": "HDFC NIFTY 100 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "149869",
+   "name": "HDFC NIFTY 100 Index Fund",
+   "plan": "Regular Plan"
+  }
+ ],
+ "NIFTY_NEXT50": [
+  {
+   "code": "120684",
+   "name": "ICICI Prudential Nifty Next 50 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "112957",
+   "name": "ICICI Prudential Nifty Next 50 Index Fund",
+   "plan": "Regular Plan"
+  }
+ ],
+ "NIFTY50": [
+  {
+   "code": "120716",
+   "name": "UTI Nifty 50 Index Fund",
+   "plan": "Direct Plan"
+  },
+  {
+   "code": "100822",
+   "name": "UTI Nifty 50 Index Fund",
+   "plan": "Regular Plan"
+  }
+ ]
+}

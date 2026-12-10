@@ -1,0 +1,2822 @@
+{
+ "F0206": {
+  "direct": "bandhan-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0260": {
+  "direct": "invesco-india-mid-cap-fund-direct-growth",
+  "regular": "invesco-india-mid-cap-fund-growth"
+ },
+ "F0258": {
+  "direct": "hsbc-midcap-fund-direct-growth",
+  "regular": null
+ },
+ "F0213": {
+  "direct": "iti-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0290": {
+  "direct": "invesco-india-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0389": {
+  "direct": "quant-multi-asset-allocation-fund-direct-growth",
+  "regular": "escorts-gilt-plan-growth"
+ },
+ "F0267": {
+  "direct": "whiteoak-capital-mid-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0169": {
+  "direct": "edelweiss-mid-and-small-cap-fund-direct-growth",
+  "regular": "edelweiss-mid-and-small-cap-fund-growth"
+ },
+ "F0122": {
+  "direct": "iti-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0268": {
+  "direct": "axis-multicap-fund-direct-growth",
+  "regular": null
+ },
+ "F0474": {
+  "direct": "dsp-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0115": {
+  "direct": "bank-of-india-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0282": {
+  "direct": "whiteoak-capital-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0227": {
+  "direct": "360-one-flexicap-fund-direct-growth",
+  "regular": null
+ },
+ "F0272": {
+  "direct": "hsbc-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0487": {
+  "direct": "whiteoak-capital-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0121": {
+  "direct": "hdfc-equity-fund-direct-growth",
+  "regular": "hdfc-equity-fund-growth"
+ },
+ "F0275": {
+  "direct": "kotak-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0298": {
+  "direct": "edelweiss-aggressive-hybrid-fund-direct-growth",
+  "regular": "edelweiss-prudent-advantage-fund-growth"
+ },
+ "F0478": {
+  "direct": "icici-prudential-multi-asset-allocation-fund-direct-growth",
+  "regular": "icici-prudential-dynamic-plan-growth"
+ },
+ "F0398": {
+  "direct": "bank-of-india-aggressive-hybrid-fund-direct-growth",
+  "regular": "boi-axa-mid-cap-equity-debt-fund-regular-growth"
+ },
+ "F0155": {
+  "direct": "nippon-india-large-cap-fund-direct-growth",
+  "regular": "reliance-top-200-fund-growth"
+ },
+ "F0404": {
+  "direct": "icici-prudential-aggressive-hybrid-fund-direct-growth",
+  "regular": "icici-prudential-balanced-growth"
+ },
+ "F0348": {
+  "direct": "icici-prudential-balanced-advantage-fund-direct-growth",
+  "regular": "icici-prudential-balanced-advantage-fund-regular-growth"
+ },
+ "F0463": {
+  "direct": "hsbc-equity-savings-fund-direct-growth",
+  "regular": null
+ },
+ "F0347": {
+  "direct": "hdfc-balanced-advantage-fund-direct-growth",
+  "regular": "hdfc-growth-fund-growth"
+ },
+ "F0030": {
+  "direct": "bandhan-gilt-fund-direct-growth",
+  "regular": "idfc-g-sec-fund-investment-regular-growth-(re-launched)"
+ },
+ "F0337": {
+  "direct": "parag-parikh-conservative-hybrid-fund-direct-growth",
+  "regular": null
+ },
+ "F0336": {
+  "direct": "nippon-india-conservative-hybrid-fund-direct-growth",
+  "regular": "reliance-monthly-income-plan-growth"
+ },
+ "F0366": {
+  "direct": "edelweiss-equity-savings-advantage-fund-direct-growth",
+  "regular": "edelweiss-equity-savings-advantage-fund-regular-growth"
+ },
+ "F0523": {
+  "direct": "360-one-dynamic-term-fund-direct-growth",
+  "regular": "iifl-dynamic-bond-fund-growth"
+ },
+ "F0512": {
+  "direct": "franklin-india-corporate-bond-fund-direct-growth",
+  "regular": "franklin-india-iba-direct-growth"
+ },
+ "F0655": {
+  "direct": "axis-short-term-fund-direct-growth",
+  "regular": "axis-short-term-fund-growth"
+ },
+ "F0106": {
+  "direct": "icici-prudential-short-term-plan-direct-growth",
+  "regular": "icici-prudential-short-term-plan-growth"
+ },
+ "F0418": {
+  "direct": "invesco-india-arbitrage-fund-direct-growth",
+  "regular": "invesco-india-arbitrage-fund-growth"
+ },
+ "F0329": {
+  "direct": "tata-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0661": {
+  "direct": "groww-short-term-fund-direct-growth",
+  "regular": "indiabulls-short-term-fund-regular-growth"
+ },
+ "F0077": {
+  "direct": "tata-money-market-fund-direct-growth",
+  "regular": "tata-liquid-fund-regular-growth"
+ },
+ "F0007": {
+  "direct": "dsp-corporate-bond-fund-direct-growth",
+  "regular": null
+ },
+ "F0711": {
+  "direct": "icici-prudential-ultra-short-to-short-term-fund-direct-growth",
+  "regular": "icici-prudential-flexible-income-plan-regular-growth"
+ },
+ "F0508": {
+  "direct": "uti-banking-psu-debt-fund-direct-growth",
+  "regular": "uti-banking-psu-debt-fund-regular-growth"
+ },
+ "F0001": {
+  "direct": "franklin-india-banking-psu-debt-fund-direct-growth",
+  "regular": "franklin-india-banking-psu-debt-fund-direct-growth"
+ },
+ "F0328": {
+  "direct": "sundaram-arbitrage-fund-direct-growth",
+  "regular": "principal-arbitrage-fund-regular-growth"
+ },
+ "F0716": {
+  "direct": "lic-mf-ultra-short-to-short-term-fund-direct-growth",
+  "regular": "lic-mf-savings-plus-fund-growth"
+ },
+ "F0690": {
+  "direct": "lic-mf-ultra-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0079": {
+  "direct": "union-money-market-fund-direct-growth",
+  "regular": null
+ },
+ "F0044": {
+  "direct": "edelweiss-liquid-fund-direct-growth",
+  "regular": "edelweiss-liquid-fund-direct-growth"
+ },
+ "F0570": {
+  "direct": "birla-sun-life-cash-plus-direct-growth",
+  "regular": null
+ },
+ "F0572": {
+  "direct": "axis-liquid-direct-fund-growth",
+  "regular": null
+ },
+ "F0033": {
+  "direct": "icici-prudential-long-term-gilt-fund-direct-growth",
+  "regular": "icici-prudential-long-term-gilt-fund-growth"
+ },
+ "F0053": {
+  "direct": "pgim-india-liquid-fund-direct-plan-growth",
+  "regular": "dhfl-pramerica-insta-cash-plus-fund-growth"
+ },
+ "F0538": {
+  "direct": "mirae-asset-dynamic-term-fund-direct-growth",
+  "regular": "mirae-asset-dynamic-bond-fund-regular-growth"
+ },
+ "F0084": {
+  "direct": "bank-of-india-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0099": {
+  "direct": "tata-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0638": {
+  "direct": "axis-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0087": {
+  "direct": "franklin-india-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0322": {
+  "direct": "motilal-oswal-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0428": {
+  "direct": "whiteoak-capital-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0327": {
+  "direct": "quant-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0591": {
+  "direct": "franklin-india-long-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0207": {
+  "direct": "bank-of-india-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0174": {
+  "direct": "motilal-oswal-most-focused-midcap-30-fund-direct-growth",
+  "regular": "motilal-oswal-most-focused-midcap-30-fund-regular-growth"
+ },
+ "F0259": {
+  "direct": "icici-prudential-mid-cap-direct-plan-growth",
+  "regular": "icici-prudential-midcap-fund-growth"
+ },
+ "F0194": {
+  "direct": "lic-mf-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0234": {
+  "direct": "invesco-india-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0292": {
+  "direct": "mahindra-manulife-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0387": {
+  "direct": "nippon-india-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0261": {
+  "direct": "jm-mid-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0188": {
+  "direct": "bank-of-india-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0113": {
+  "direct": "bajaj-finserv-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0276": {
+  "direct": "mahindra-manulife-multi-cap-fund-direct-growth",
+  "regular": "mahindra-badhat-yojana-regular-dividend"
+ },
+ "F0179": {
+  "direct": "sundaram-select-midcap-direct-growth",
+  "regular": "sundaram-select-midcap-regular-growth"
+ },
+ "F0124": {
+  "direct": "motilal-oswal-most-focused-multicap-35-fund-direct-growth",
+  "regular": "motilal-oswal-most-focused-multicap-35-fund-regular-growth"
+ },
+ "F0175": {
+  "direct": "nippon-india-growth-mid-cap-fund-direct-growth",
+  "regular": "reliance-growth-growth"
+ },
+ "F0112": {
+  "direct": "birla-sun-life-equity-fund-direct-growth",
+  "regular": "birla-sun-life-equity-fund-growth"
+ },
+ "F0247": {
+  "direct": "invesco-india-large-cap-fund-direct-growth",
+  "regular": "invesco-india-business-leaders-fund-growth"
+ },
+ "F0233": {
+  "direct": "icici-prudential-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0296": {
+  "direct": "bandhan-aggressive-hybrid-fund-direct-growth",
+  "regular": "idfc balanced fund-regular-growth"
+ },
+ "F0263": {
+  "direct": "mahindra-manulife-mid-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0232": {
+  "direct": "hsbc-india-opportunities-fund-direct-growth",
+  "regular": "hsbc-india-opportunities-fund-growth"
+ },
+ "F0130": {
+  "direct": "quant-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0162": {
+  "direct": "taurus-large-cap-fund-direct-growth",
+  "regular": "taurus-bonanza-fund-regular-growth"
+ },
+ "F0119": {
+  "direct": "edelweiss-economic-resurgence-fund-direct-growth",
+  "regular": "edelweiss-economic-resurgence-fund-regular-growth"
+ },
+ "F0171": {
+  "direct": "hdfc-mid-cap-fund-direct-growth",
+  "regular": "hdfc-mid-cap-opportunities-fund-growth"
+ },
+ "F0253": {
+  "direct": "whiteoak-capital-large-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0167": {
+  "direct": "baroda-bnp-paribas-midcap-fund-direct-growth",
+  "regular": "bnp-paribas-mid-cap-fund-growth"
+ },
+ "F0143": {
+  "direct": "idfc-equity-fund-direct-growth",
+  "regular": null
+ },
+ "F0242": {
+  "direct": "whiteoak-capital-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0226": {
+  "direct": "union-small-and-midcap-fund-direct-growth",
+  "regular": "union-kbc-small-and-midcap-fund-regular-growth"
+ },
+ "F0391": {
+  "direct": "sbi-magnum-monthly-i-come-plan-floater-direct-growth",
+  "regular": "sbi-magnum-monthly-income-plan-floater-growth"
+ },
+ "F0236": {
+  "direct": "jm-flexi-cap-fund-direct-growth",
+  "regular": "jm-multi-strategy-fund-growth"
+ },
+ "F0158": {
+  "direct": "quant-large-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0304": {
+  "direct": "quant-aggressive-hybrid-fund-direct-growth",
+  "regular": "escorts-balanced-fund-growth"
+ },
+ "F0222": {
+  "direct": "sundaram-smile-fund-direct-growth",
+  "regular": "sundaram-smile-fund-regular-growth"
+ },
+ "F0273": {
+  "direct": "icici-prudential-multi-cap-fund-direct-growth",
+  "regular": "icici-prudential-multicap-fund-growth"
+ },
+ "F0300": {
+  "direct": "kotak-aggressive-hybrid-fund-direct-growth",
+  "regular": "kotak-balance-dividend"
+ },
+ "F0302": {
+  "direct": "navi-aggressive-hybrid-fund-direct-growth",
+  "regular": null
+ },
+ "F0145": {
+  "direct": "baroda-bnp-paribas-large-cap-fund-direct-growth",
+  "regular": "bnp-paribas-equity-fund-growth"
+ },
+ "F0278": {
+  "direct": "nippon-india-multi-cap-fund-direct-growth",
+  "regular": "reliance-equity-opportunities-fund-growth"
+ },
+ "F0410": {
+  "direct": "sbi-aggressive-hybrid-fund-direct-plan-growth",
+  "regular": "sbi-magnum-balanced-fund-growth"
+ },
+ "F0210": {
+  "direct": "edelweiss-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0340": {
+  "direct": "birla-sun-life-balanced-advantage-fund-direct-growth",
+  "regular": "birla-sun-life-balanced-advantage-fund-growth"
+ },
+ "F0146": {
+  "direct": "dsp-large-cap-fund-direct-growth",
+  "regular": "dsp-blackrock-top-100-equity-fund-regular-growth"
+ },
+ "F0144": {
+  "direct": "bank-of-india-large-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0017": {
+  "direct": "birla-sun-life-corporate-bond-fund-direct-growth",
+  "regular": "birla-sun-life-corporate-bond-fund-regular-growth"
+ },
+ "F0217": {
+  "direct": "nippon-india-small-cap-fund-direct-growth",
+  "regular": "reliance-small-cap-fund-growth"
+ },
+ "F0431": {
+  "direct": "baroda-bnp-paribas-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0430": {
+  "direct": "axis-balanced-advantage-fund-direct-growth",
+  "regular": "axis-dynamic-equity-fund-regular-dividend"
+ },
+ "F0129": {
+  "direct": "parag-parikh-long-term-value-fund-direct-growth",
+  "regular": "parag-parikh-long-term-value-fund-regular-growth"
+ },
+ "F0355": {
+  "direct": "quant-dynamic-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0445": {
+  "direct": "whiteoak-capital-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0406": {
+  "direct": "jm-aggressive-hybrid-fund-direct-growth",
+  "regular": "jm-balanced-growth"
+ },
+ "F0150": {
+  "direct": "icici-prudential-large-cap-fund-direct-growth",
+  "regular": "icici-prudential-focused-bluechip-equity-fund-retail-growth"
+ },
+ "F0249": {
+  "direct": "jm-equity-direct-growth",
+  "regular": "jm-equity-growth"
+ },
+ "F0407": {
+  "direct": "mahindra-manulife-aggressive-hybrid-fund-direct-growth",
+  "regular": null
+ },
+ "F0344": {
+  "direct": "dsp-blackrock-dynamic-asset-allocation-fund-direct-growth",
+  "regular": "dsp-blackrock-dynamic-asset-allocation-fund-regular-growth"
+ },
+ "F0437": {
+  "direct": "mahindra-manulife-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0466": {
+  "direct": "mirae-asset-equity-savings-fund-direct-growth",
+  "regular": null
+ },
+ "F0439": {
+  "direct": "nippon-india-balanced-advantage-fund-direct-growth",
+  "regular": "reliance-nri-equity-fund-growth"
+ },
+ "F0149": {
+  "direct": "hdfc-large-cap-fund-direct-growth",
+  "regular": "hdfc-top-200-growth"
+ },
+ "F0438": {
+  "direct": "mirae-asset-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0369": {
+  "direct": "kotak-equity-savings-fund-direct-growth",
+  "regular": "kotak-equity-savings-fund-regular-growth"
+ },
+ "F0346": {
+  "direct": "franklin-india-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0356": {
+  "direct": "sbi-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0450": {
+  "direct": "aditya-birla-sun-life-conservative-hybrid-fund-direct-growth",
+  "regular": "birla-sun-life-mip-ii-wealth-25-regular-growth"
+ },
+ "F0521": {
+  "direct": "invesco-india-corporate-bond-opportunities-fund-direct-growth",
+  "regular": "invesco-india-corporate-bond-opportunities-fund-regular-growth"
+ },
+ "F0458": {
+  "direct": "icici-prudential-conservative-hybrid-fund-direct-growth",
+  "regular": "icici-prudential-regular-savings-fund-direct-growth"
+ },
+ "F0024": {
+  "direct": "nippon-india-credit-risk-fund-direct-growth",
+  "regular": "reliance-regular-savings-fund-debt-growth"
+ },
+ "F0365": {
+  "direct": "dsp-blackrock-equity-savings-fund-direct-growth",
+  "regular": "dsp-blackrock-equity-savings-fund-regular-growth"
+ },
+ "F0518": {
+  "direct": "axis-fixed-i-come-opportunities-fund-direct-growth",
+  "regular": "axis-fixed-income-opportunities-fund-growth"
+ },
+ "F0338": {
+  "direct": "sbi-magnum-monthly-i-come-plan-direct-growth",
+  "regular": "sbi-magnum-monthly-income-plan-growth"
+ },
+ "F0468": {
+  "direct": "uti-equity-savings-fund-direct-growth",
+  "regular": null
+ },
+ "F0455": {
+  "direct": "dsp-conservative-hybrid-fund-direct-growth",
+  "regular": "dsp-blackrock-mip-fund-growth"
+ },
+ "F0550": {
+  "direct": "icici-prudential-floating-interest-rates-fund-direct-growth",
+  "regular": "icici-prudential-savings-fund-growth"
+ },
+ "F0383": {
+  "direct": "edelweiss-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0510": {
+  "direct": "baroda-bnp-paribas-corporate-bond-fund-direct-growth",
+  "regular": "bnp-paribas-bond-fund-growth"
+ },
+ "F0656": {
+  "direct": "bandhan-short-term-fund-direct-growth",
+  "regular": "idfc-super-saver-income-fund-short-term-regular-growth"
+ },
+ "F0509": {
+  "direct": "axis-corporate-bond-fund-direct-growth",
+  "regular": "axis-corporate-debt-opportunities-fund-regular-growth"
+ },
+ "F0671": {
+  "direct": "nippon-india-short-term-fund-direct-growth",
+  "regular": "reliance-short-term-fund-growth"
+ },
+ "F0110": {
+  "direct": "tata-ultra-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0309": {
+  "direct": "birla-sun-life-enhanced-arbitrage-fund-direct-growth",
+  "regular": "birla-sun-life-enhanced-arbitrage-fund-growth"
+ },
+ "F0525": {
+  "direct": "axis-dynamic-term-fund-direct-growth",
+  "regular": "axis-dynamic-bond-fund-growth"
+ },
+ "F0320": {
+  "direct": "kotak-arbitrage-fund-direct-growth",
+  "regular": "kotak-equity-arbitrage-fund-regular-growth"
+ },
+ "F0364": {
+  "direct": "bandhan-equity-savings-fund-direct-growth",
+  "regular": "idfc-arbitrage-plus-fund-regular-growth"
+ },
+ "F0625": {
+  "direct": "axis-money-market-fund-direct-growth",
+  "regular": null
+ },
+ "F0316": {
+  "direct": "edelweiss-arbitrage-fund-direct-growth",
+  "regular": "edelweiss-arbitrage-fund-regular-growth"
+ },
+ "F0066": {
+  "direct": "bandhan-money-market-fund-direct-growth",
+  "regular": "idfc-money-manager-treasury-plan-regular-growth"
+ },
+ "F0553": {
+  "direct": "sbi-floating-interest-rates-fund-direct-growth",
+  "regular": null
+ },
+ "F0719": {
+  "direct": "nippon-india-ultra-short-to-short-term-fund-direct-growth",
+  "regular": "reliance-money-manager-fund-growth"
+ },
+ "F0701": {
+  "direct": "axis-ultra-short-to-short-term-fund-direct-growth",
+  "regular": "axis-treasury-advantage-fund-growth"
+ },
+ "F0692": {
+  "direct": "mirae-asset-ultra-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0422": {
+  "direct": "mirae-asset-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0718": {
+  "direct": "mirae-asset-ultra-short-to-short-term-fund-direct-growth",
+  "regular": "mirae-asset-savings-fund-direct-growth"
+ },
+ "F0715": {
+  "direct": "kotak-ultra-short-to-short-term-fund-direct-growth",
+  "regular": "kotak-low-duration-fund-standard-growth"
+ },
+ "F0633": {
+  "direct": "kotak-floater-short-term-direct-growth",
+  "regular": null
+ },
+ "F0541": {
+  "direct": "sbi-dynamic-term-fund-direct-growth",
+  "regular": "sbi-dynamic-bond-fund-growth"
+ },
+ "F0539": {
+  "direct": "nippon-india-dynamic-term-fund-direct-growth",
+  "regular": "reliance-dynamic-bond-fund-growth"
+ },
+ "F0544": {
+  "direct": "aditya-birla-sun-life-floating-interest-rate-direct-fund-growth",
+  "regular": "birla-sun-life-floating-rate-fund-long-term-plan-regular-growth"
+ },
+ "F0010": {
+  "direct": "nippon-india-corporate-bond-fund-direct-growth",
+  "regular": "reliance-medium-term-fund-growth"
+ },
+ "F0626": {
+  "direct": "bajaj-finserv-money-market-fund-direct-growth",
+  "regular": null
+ },
+ "F0687": {
+  "direct": "invesco-india-ultra-short-term-fund-direct-growth",
+  "regular": "invesco-india-medium-term-bond-fund-growth"
+ },
+ "F0673": {
+  "direct": "sundaram-short-term-fund-direct-growth",
+  "regular": "principal-short-term-income-fund-growth"
+ },
+ "F0704": {
+  "direct": "baroda-bnp-paribas-ultra-short-to-short-term-fund-direct-growth",
+  "regular": "bnp-paribas-money-plus-fund-growth"
+ },
+ "F0722": {
+  "direct": "tata-ultra-short-to-short-term-fund-direct-growth",
+  "regular": "tata-floater-fund-regular-growth"
+ },
+ "F0009": {
+  "direct": "icici-prudential-corporate-bond-fund-direct-plan-growth",
+  "regular": "icici-prudential-ultra-short-term-plan-regular-growth"
+ },
+ "F0313": {
+  "direct": "baroda-bnp-paribas-arbitrage-fund-direct-growth",
+  "regular": "bnp-paribas-enhanced-arbitrage-fund-direct-growth"
+ },
+ "F0503": {
+  "direct": "lic-mf-banking-psu-debt-fund-direct-growth",
+  "regular": "lic-mf-income-plus-fund-growth"
+ },
+ "F0543": {
+  "direct": "uti-dynamic-term-fund-direct-growth",
+  "regular": "uti-dynamic-bond-fund-regular-growth"
+ },
+ "F0688": {
+  "direct": "iti-ultra-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0006": {
+  "direct": "idfc-corporate-bond-fund-direct-growth",
+  "regular": "idfc-corporate-bond-fund-regular-growth"
+ },
+ "F0496": {
+  "direct": "bandhan-banking-and-psu-debt-fund-direct-growth",
+  "regular": "idfc-banking-debt-fund-regular-growth"
+ },
+ "F0557": {
+  "direct": "axis-gilt-fund-direct-plan-growth",
+  "regular": "axis-constant-maturity-10-year-fund-growth"
+ },
+ "F0058": {
+  "direct": "sundaram-liquid-direct-growth",
+  "regular": "principal-cash-mgmt-fund-growth"
+ },
+ "F0045": {
+  "direct": "franklin-india-liquid-fund-super-institutional-plan-direct-growth",
+  "regular": null
+ },
+ "F0501": {
+  "direct": "icici-prudential-banking-and-psu-debt-fund-direct-growth",
+  "regular": "icici-prudential-banking-psu-debt-fund-regular-growth"
+ },
+ "F0577": {
+  "direct": "groww-liquid-fund-direct-growth",
+  "regular": "indiabulls-liquid-fund-growth"
+ },
+ "F0583": {
+  "direct": "mahindra-manulife-liquid-fund-direct-growth",
+  "regular": "mahindra-liquid-fund-regular-growth"
+ },
+ "F0576": {
+  "direct": "dsp-liquid-fund-direct-growth",
+  "regular": "dsp-blackrock-liquidity-fund-direct-growth"
+ },
+ "F0052": {
+  "direct": "nippon-india-liquid-fund-direct-growth",
+  "regular": "reliance-liquid-fund-treasury-plan-growth"
+ },
+ "F0063": {
+  "direct": "union-liquid-fund-direct-growth",
+  "regular": null
+ },
+ "F0042": {
+  "direct": "boi-axa-liquid-fund-direct-growth",
+  "regular": null
+ },
+ "F0059": {
+  "direct": "tata-liquid-fund-direct-plan-growth",
+  "regular": "tata-money-market-fund-regular-growth"
+ },
+ "F0003": {
+  "direct": "iti-banking-psu-debt-fund-direct-growth",
+  "regular": null
+ },
+ "F0617": {
+  "direct": "icici-prudential-medium-to-long-term-fund-direct-growth",
+  "regular": "icici-prudential-income-opportunities-fund-growth"
+ },
+ "F0579": {
+  "direct": "invesco-india-liquid-fund-direct-growth",
+  "regular": null
+ },
+ "F0073": {
+  "direct": "lic-mf-money-market-fund-direct-growth",
+  "regular": null
+ },
+ "F0452": {
+  "direct": "boi-axa-regular-return-fund-direct-growth",
+  "regular": "boi-axa-regular-return-fund-regular-growth"
+ },
+ "F0588": {
+  "direct": "aditya-birla-sun-life-long-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0558": {
+  "direct": "baroda-bnp-paribas-gilt-fund-direct-growth",
+  "regular": "baroda-pioneer-gilt-fund-growth"
+ },
+ "F0038": {
+  "direct": "sbi-gilt-fund-direct-growth",
+  "regular": "sbi-magnum-gilt-long-term-plan-growth"
+ },
+ "F0109": {
+  "direct": "motilal-oswal-most-ultra-short-term-bond-fund-direct-growth",
+  "regular": "motilal-oswal-most-ultra-short-term-bond-fund-regular-growth"
+ },
+ "F0567": {
+  "direct": "uti-gilt-advantage-fund-long-term-plan-direct-growth",
+  "regular": "uti-gilt-advantage-fund-long-term-plan-growth"
+ },
+ "F0593": {
+  "direct": "icici-prudential-long-term-fund-direct-growth",
+  "regular": "icici-prudential-income-fund-growth"
+ },
+ "F0618": {
+  "direct": "jm-medium-to-long-term-fund-direct-growth",
+  "regular": "jm-income-growth"
+ },
+ "F0082": {
+  "direct": "bajaj-finserv-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0561": {
+  "direct": "franklin-india-gilt-fund-direct-growth",
+  "regular": null
+ },
+ "F0644": {
+  "direct": "hsbc-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0649": {
+  "direct": "mirae-asset-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0091": {
+  "direct": "kotak-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0083": {
+  "direct": "bandhan-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0639": {
+  "direct": "baroda-bnp-paribas-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0254": {
+  "direct": "bandhan-mid-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0590": {
+  "direct": "bandhan-long-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0089": {
+  "direct": "icici-prudential-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0385": {
+  "direct": "kotak-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0172": {
+  "direct": "iti-mid-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0215": {
+  "direct": "lic-mf-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0166": {
+  "direct": "axis-midcap-fund-direct-growth",
+  "regular": "axis-midcap-fund-growth"
+ },
+ "F0193": {
+  "direct": "iti-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0256": {
+  "direct": "canara-robeco-mid-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0377": {
+  "direct": "aditya-birla-sun-life-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0183": {
+  "direct": "union-midcap-fund-direct-growth",
+  "regular": null
+ },
+ "F0262": {
+  "direct": "kotak-mid-cap-fund-direct-growth",
+  "regular": "kotak-emerging-equity-scheme-regular-growth"
+ },
+ "F0219": {
+  "direct": "quant-small-cap-fund-direct-plan-growth",
+  "regular": "escorts-income-bond-growth"
+ },
+ "F0190": {
+  "direct": "edelweiss-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0185": {
+  "direct": "aditya-birla-sun-life-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0218": {
+  "direct": "pgim-india-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0209": {
+  "direct": "dsp-blackrock-micro-cap-fund-direct-growth",
+  "regular": "dsp-blackrock-micro-cap-fund-regular-growth"
+ },
+ "F0264": {
+  "direct": "mirae-asset-midcap-fund-direct-growth",
+  "regular": null
+ },
+ "F0202": {
+  "direct": "union-multicap-fund-direct-growth",
+  "regular": null
+ },
+ "F0239": {
+  "direct": "mirae-asset-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0180": {
+  "direct": "tata-mid-cap-direct-plan-growth",
+  "regular": "tata-mid-cap-growth-fund-regular-dividend"
+ },
+ "F0189": {
+  "direct": "baroda-bnp-paribas-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0269": {
+  "direct": "canara-robeco-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0230": {
+  "direct": "canara-robeco-equity-diversified-direct-growth",
+  "regular": "canara-robeco-equity-diversified-growth"
+ },
+ "F0486": {
+  "direct": "uti-wealth-builder-fund-direct-growth",
+  "regular": "uti-wealth-builder-fund-growth"
+ },
+ "F0403": {
+  "direct": "hsbc-aggressive-hybrid-fund-direct-growth",
+  "regular": null
+ },
+ "F0277": {
+  "direct": "mirae-asset-multicap-fund-direct-growth",
+  "regular": null
+ },
+ "F0187": {
+  "direct": "bandhan-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0283": {
+  "direct": "axis-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0198": {
+  "direct": "sbi-multicap-fund-direct-growth",
+  "regular": null
+ },
+ "F0125": {
+  "direct": "navi-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0244": {
+  "direct": "canara-robeco-large-cap-fund-direct-growth",
+  "regular": "canara-robeco-large-cap+-fund-growth"
+ },
+ "F0237": {
+  "direct": "kotak-flexi-cap-fund-direct-growth",
+  "regular": "kotak-select-focus-fund-regular-growth"
+ },
+ "F0161": {
+  "direct": "tata-large-cap-fund-direct-growth",
+  "regular": "tata-large-cap-fund-regular-growth"
+ },
+ "F0408": {
+  "direct": "mirae-asset-aggressive-hybrid-fund-direct-growth",
+  "regular": "mirae-asset-prudence-fund-regular-growth"
+ },
+ "F0476": {
+  "direct": "hdfc-multi-asset-allocation-fund-direct-growth",
+  "regular": "hdfc-multiple-yield-fund-plan-2005-growth"
+ },
+ "F0245": {
+  "direct": "groww-large-cap-fund-direct-growth",
+  "regular": "indiabulls-blue-chip-fund-growth"
+ },
+ "F0288": {
+  "direct": "hsbc-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0151": {
+  "direct": "iti-large-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0152": {
+  "direct": "kotak-large-cap-fund-direct-growth",
+  "regular": "kotak-50-regular-dividend"
+ },
+ "F0116": {
+  "direct": "baroda-bnp-paribas-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0114": {
+  "direct": "idfc-premier-equity-fund-direct-growth",
+  "regular": "idfc-premier-equity-fund-regular-growth"
+ },
+ "F0148": {
+  "direct": "franklin-india-large-cap-fund-direct-growth",
+  "regular": "franklin-india-bluechip-direct-growth"
+ },
+ "F0400": {
+  "direct": "canara-robeco-aggressive-hybrid-fund-direct-growth",
+  "regular": "canara-robeco-balance-growth"
+ },
+ "F0120": {
+  "direct": "franklin-india-prima-plus-direct-growth",
+  "regular": "franklin-india-equity-fund-direct-growth"
+ },
+ "F0139": {
+  "direct": "union-equity-fund-direct-growth",
+  "regular": "union-kbc-equity-fund-growth"
+ },
+ "F0123": {
+  "direct": "lic-mf-equity-fund-direct-growth",
+  "regular": "lic-mf-equity-fund-growth"
+ },
+ "F0147": {
+  "direct": "edelweiss-large-cap-fund-direct-growth",
+  "regular": "edelweiss-diversified-growth-equity-top-100-fund-growth"
+ },
+ "F0141": {
+  "direct": "aditya-birla-sun-life-large-cap-direct-fund-growth",
+  "regular": "birla-sun-life-frontline-equity-fund-regular-growth"
+ },
+ "F0295": {
+  "direct": "uti-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0246": {
+  "direct": "hsbc-equity-fund-direct-growth",
+  "regular": "hsbc-equity-fund-growth"
+ },
+ "F0345": {
+  "direct": "edelweiss-absolute-return-fund-direct-growth",
+  "regular": "edelweiss-absolute-return-fund-dividend"
+ },
+ "F0251": {
+  "direct": "mirae-asset-large-cap-fund-direct-growth",
+  "regular": "mirae-asset-india-opportunities-fund-regular-growth"
+ },
+ "F0520": {
+  "direct": "hsbc-credit-risk-fund-direct-growth",
+  "regular": null
+ },
+ "F0399": {
+  "direct": "baroda-bnp-paribas-aggressive-hybrid-fund-direct-growth",
+  "regular": "bnp-paribas-balanced-fund-direct-growth"
+ },
+ "F0405": {
+  "direct": "invesco-india-aggressive-hybrid-fund-direct-growth",
+  "regular": null
+ },
+ "F0297": {
+  "direct": "dsp-aggressive-hybrid-fund-direct-growth",
+  "regular": "dsp-blackrock-balanced-fund-growth"
+ },
+ "F0159": {
+  "direct": "sbi-large-cap-direct-plan-growth",
+  "regular": "sbi-bluechip-fund-growth"
+ },
+ "F0250": {
+  "direct": "mahindra-manulife-large-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0238": {
+  "direct": "mahindra-manulife-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0307": {
+  "direct": "union-aggressive-hybrid-fund-direct-growth",
+  "regular": null
+ },
+ "F0308": {
+  "direct": "uti-balanced-fund-direct-growth",
+  "regular": "uti-balanced-fund-growth"
+ },
+ "F0126": {
+  "direct": "nippon-india-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0342": {
+  "direct": "idfc-dynamic-equity-fund-direct-growth",
+  "regular": "idfc-dynamic-equity-fund-regular-growth"
+ },
+ "F0409": {
+  "direct": "nippon-india-aggressive-hybrid-fund-direct-growth",
+  "regular": "reliance-regular-savings-fund-balanced-growth"
+ },
+ "F0350": {
+  "direct": "kotak-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0284": {
+  "direct": "canara-robeco-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0134": {
+  "direct": "tata-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0299": {
+  "direct": "franklin-india-aggressive-hybrid-fund-direct-growth",
+  "regular": "franklin-india-balanced-fund-direct-growth"
+ },
+ "F0343": {
+  "direct": "boi-axa-equity-debt-rebalancer-fund-direct-growth",
+  "regular": "boi-axa-equity-debt-rebalancer-fund-regular-growth"
+ },
+ "F0160": {
+  "direct": "sundaram-large-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0434": {
+  "direct": "hsbc-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0163": {
+  "direct": "union-largecap-fund-direct-growth",
+  "regular": "union-focussed-largecap-fund-regular-dividend"
+ },
+ "F0164": {
+  "direct": "uti-unit-scheme-1986-mastershare-direct-growth",
+  "regular": "uti-unit-scheme-1986-(mastershare)-growth"
+ },
+ "F0462": {
+  "direct": "baroda-bnp-paribas-equity-savings-fund-direct-growth",
+  "regular": null
+ },
+ "F0211": {
+  "direct": "franklin-india-small-cap-fund-direct-growth",
+  "regular": "franklin-india-smaller-companies-fund-direct-growth"
+ },
+ "F0465": {
+  "direct": "mahindra-manulife-equity-savings-fund-direct-growth",
+  "regular": "mahindra-dhan-sanchay-yojana-regular-growth"
+ },
+ "F0443": {
+  "direct": "sundaram-dynamic-asset-allocation-fund-direct-growth",
+  "regular": "principal-smart-equity-fund-growth"
+ },
+ "F0375": {
+  "direct": "sundaram-equity-savings-fund-direct-growth",
+  "regular": "principal-equity-savings-fund-growth"
+ },
+ "F0368": {
+  "direct": "hdfc-equity-savings-fund-direct-growth",
+  "regular": "hdfc-equity-savings-fund-growth"
+ },
+ "F0022": {
+  "direct": "icici-prudential-credit-risk-fund-direct-growth",
+  "regular": "icici-prudential-credit-risk-fund-direct-growth"
+ },
+ "F0349": {
+  "direct": "iti-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0357": {
+  "direct": "tata-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0457": {
+  "direct": "hsbc-monthly-i-come-plan-direct-growth",
+  "regular": "hsbc-mip-savings-plan-growth"
+ },
+ "F0459": {
+  "direct": "kotak-conservative-hybrid-fund-direct-growth",
+  "regular": "kotak-monthly-income-plan-regular-growth"
+ },
+ "F0362": {
+  "direct": "birla-sun-life-equity-savings-fund-direct-growth",
+  "regular": "birla-sun-life-equity-savings-fund-regular-growth"
+ },
+ "F0453": {
+  "direct": "baroda-bnp-paribas-conservative-hybrid-fund-direct-growth",
+  "regular": "bnp-paribas-monthly-income-plan-growth"
+ },
+ "F0519": {
+  "direct": "hdfc-credit-risk-fund-direct-growth",
+  "regular": "hdfc-corporate-debt-opportunities-fund-regular-growth"
+ },
+ "F0025": {
+  "direct": "sbi-corporate-credit-risk-bond-fund-direct-growth",
+  "regular": "sbi-corporate-bond-fund-growth"
+ },
+ "F0454": {
+  "direct": "canara-robeco-monthly-i-come-plan-direct-growth",
+  "regular": "canara-robeco-monthly-income-plan-growth"
+ },
+ "F0374": {
+  "direct": "sbi-equity-savings-fund-direct-growth",
+  "regular": "sbi-equity-savings-fund-regular-growth"
+ },
+ "F0548": {
+  "direct": "franklin-india-floating-interest-rates-fund-direct-growth",
+  "regular": null
+ },
+ "F0334": {
+  "direct": "franklin-india-conservative-hybrid-fund-a-direct-growth",
+  "regular": "franklin-india-mip-direct-growth"
+ },
+ "F0460": {
+  "direct": "uti-mis-advantage-fund-direct-growth",
+  "regular": "uti-mis-advantage-fund-growth"
+ },
+ "F0367": {
+  "direct": "franklin-india-equity-savings-fund-direct-growth",
+  "regular": null
+ },
+ "F0710": {
+  "direct": "hsbc-ultra-short-to-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0536": {
+  "direct": "kotak-dynamic-term-fund-direct-growth",
+  "regular": "kotak-flexi-debt-scheme-regular-growth"
+ },
+ "F0526": {
+  "direct": "bandhan-dynamic-term-fund-direct-growth",
+  "regular": "idfc-dynamic-bond-fund-regular-growth-(re-launched)"
+ },
+ "F0551": {
+  "direct": "kotak-floating-interest-rates-fund-direct-growth",
+  "regular": null
+ },
+ "F0669": {
+  "direct": "mahindra-manulife-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0522": {
+  "direct": "uti-i-come-opportunities-fund-direct-growth",
+  "regular": "uti-income-opportunities-fund-growth"
+ },
+ "F0456": {
+  "direct": "hdfc-conservative-hybrid-fund-direct-growth",
+  "regular": "hdfc-monthly-income-plan-long-term-plan-growth"
+ },
+ "F0103": {
+  "direct": "aditya-birla-sun-life-short-term-direct-fund-direct-growth",
+  "regular": "birla-sun-life-short-term-opportunities-fund-regular-growth"
+ },
+ "F0678": {
+  "direct": "axis-ultra-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0549": {
+  "direct": "hdfc-floating-interest-rates-fund-direct-plan-growth",
+  "regular": "hdfc-floating-rate-i-come-fund-short-term-fund-wp-direct-growth"
+ },
+ "F0601": {
+  "direct": "bandhan-medium-term-fund-direct-growth",
+  "regular": "idfc-super-saver-income-fund-medium-term-regular-growth"
+ },
+ "F0069": {
+  "direct": "franklin-india-savings-plus-fund-direct-growth",
+  "regular": "franklin-india-savings-plus-fund-direct-growth"
+ },
+ "F0074": {
+  "direct": "nippon-india-money-market-fund-direct-growth",
+  "regular": "reliance-liquidity-fund-growth"
+ },
+ "F0537": {
+  "direct": "mahindra-manulife-dynamic-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0717": {
+  "direct": "mahindra-manulife-ultra-short-to-short-term-fund-direct-growth",
+  "regular": "mahindra-alp-samay-bachat-yojana-regular-growth"
+ },
+ "F0070": {
+  "direct": "hdfc-money-market-fund-direct-growth",
+  "regular": "hdfc-cash-management-fund-savings-plan-growth"
+ },
+ "F0634": {
+  "direct": "mirae-asset-money-market-fund-direct-growth",
+  "regular": null
+ },
+ "F0108": {
+  "direct": "icici-prudential-regular-i-come-fund-direct-growth",
+  "regular": "icici-prudential-regular-income-fund-growth"
+ },
+ "F0080": {
+  "direct": "uti-money-market-direct-growth",
+  "regular": "uti-money-market-direct-growth"
+ },
+ "F0413": {
+  "direct": "axis-enhanced-arbitrage-fund-direct-growth",
+  "regular": "axis-enhanced-arbitrage-fund-regular-growth"
+ },
+ "F0071": {
+  "direct": "icici-prudential-money-market-fund-direct-growth",
+  "regular": "icici-prudential-money-market-fund-regular-growth"
+ },
+ "F0427": {
+  "direct": "uti-spread-fund-direct-growth",
+  "regular": "uti-spread-fund-growth"
+ },
+ "F0709": {
+  "direct": "hdfc-ultra-short-to-short-term-fund-direct-growth",
+  "regular": "hdfc-cash-management-fund-treasury-advantage-retail-growth"
+ },
+ "F0668": {
+  "direct": "lic-mf-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0554": {
+  "direct": "tata-floating-interest-rates-fund-direct-growth",
+  "regular": null
+ },
+ "F0323": {
+  "direct": "nippon-india-arbitrage-fund-direct-growth",
+  "regular": "reliance-arbitrage-advantage-fund-growth"
+ },
+ "F0683": {
+  "direct": "dsp-ultra-short-term-fund-direct-plan-growth",
+  "regular": "dsp-blackrock-money-manager-fund-regular-growth"
+ },
+ "F0417": {
+  "direct": "icici-prudential-arbitrage-direct-growth",
+  "regular": "icici-prudential-equity-arbitrage-fund-regular-growth"
+ },
+ "F0311": {
+  "direct": "idfc-arbitrage-fund-direct-growth",
+  "regular": "idfc-arbitrage-fund-regular-growth"
+ },
+ "F0318": {
+  "direct": "hdfc-arbitrage-fund-direct-growth",
+  "regular": "hdfc-arbitrage-fund-wp-direct-growth"
+ },
+ "F0068": {
+  "direct": "edelweiss-bond-fund-direct-growth",
+  "regular": "edelweiss-bond-fund-retail-growth"
+ },
+ "F0698": {
+  "direct": "uti-ultra-short-term-fund-direct-growth",
+  "regular": "uti-floating-rate-fund-stp-growth"
+ },
+ "F0533": {
+  "direct": "icici-prudential-dynamic-term-fund-direct-growth",
+  "regular": "icici-prudential-long-term-plan-growth"
+ },
+ "F0319": {
+  "direct": "iti-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0662": {
+  "direct": "hdfc-short-term-fund-direct-plan-growth",
+  "regular": "hdfc-short-term-opportunities-fund-growth"
+ },
+ "F0667": {
+  "direct": "kotak-short-term-fund-direct-growth",
+  "regular": "kotak-bond-short-term-plan-regular-growth"
+ },
+ "F0076": {
+  "direct": "sundaram-money-market-fund-direct-growth",
+  "regular": null
+ },
+ "F0691": {
+  "direct": "mahindra-manulife-ultra-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0425": {
+  "direct": "sbi-arbitrage-fund-direct-growth",
+  "regular": "sbi-arbitrage-opportunities-fund-growth"
+ },
+ "F0627": {
+  "direct": "baroda-bnp-paribas-money-market-fund-direct-growth",
+  "regular": null
+ },
+ "F0696": {
+  "direct": "sundaram-ultra-short-term-fund-direct-growth",
+  "regular": "principal-retail-money-manager-fund-growth"
+ },
+ "F0721": {
+  "direct": "sundaram-ultra-short-to-short-term-fund-direct-growth",
+  "regular": "principal-low-duration-fund-growth"
+ },
+ "F0515": {
+  "direct": "kotak-corporate-bond-fund-direct-growth",
+  "regular": "kotak-corporate-bond-fund-standard-growth"
+ },
+ "F0513": {
+  "direct": "hsbc-corporate-bond-direct-growth",
+  "regular": null
+ },
+ "F0416": {
+  "direct": "hsbc-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0681": {
+  "direct": "baroda-bnp-paribas-ultra-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0686": {
+  "direct": "hsbc-ultra-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0689": {
+  "direct": "kotak-ultra-short-term-fund-direct-growth",
+  "regular": "kotak-treasury-advantage-fund-regular-growth"
+ },
+ "F0714": {
+  "direct": "jm-ultra-short-to-short-term-fund-direct-plan-growth",
+  "regular": null
+ },
+ "F0078": {
+  "direct": "trustmf-money-market-fund-direct-growth",
+  "regular": null
+ },
+ "F0672": {
+  "direct": "sbi-short-term-fund-direct-growth",
+  "regular": "sbi-short-term-debt-fund-growth"
+ },
+ "F0705": {
+  "direct": "canara-robeco-ultra-short-to-short-term-fund-direct-growth",
+  "regular": "canara-robeco-savings-plus-fund-regular-growth"
+ },
+ "F0004": {
+  "direct": "kotak-banking-and-psu-debt-fund-direct-growth",
+  "regular": "kotak-banking-and-psu-debt-fund-regular-growth"
+ },
+ "F0663": {
+  "direct": "hsbc-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0517": {
+  "direct": "uti-corporate-bond-fund-direct-growth",
+  "regular": null
+ },
+ "F0014": {
+  "direct": "tata-corporate-bond-fund-direct-growth",
+  "regular": null
+ },
+ "F0321": {
+  "direct": "lic-mf-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0325": {
+  "direct": "pgim-india-arbitrage-fund-direct-growth",
+  "regular": "dhfl-pramerica-arbitrage-fund-regular-growth"
+ },
+ "F0012": {
+  "direct": "sbi-corporate-bond-fund-direct-growth",
+  "regular": null
+ },
+ "F0506": {
+  "direct": "sbi-banking-and-psu-debt-fund-direct-growth",
+  "regular": "sbi-treasury-advantage-fund-growth"
+ },
+ "F0555": {
+  "direct": "uti-floating-interest-rates-fund-direct-growth",
+  "regular": null
+ },
+ "F0666": {
+  "direct": "jm-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0516": {
+  "direct": "mirae-asset-corporate-bond-fund-direct-growth",
+  "regular": null
+ },
+ "F0310": {
+  "direct": "bajaj-finserv-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0514": {
+  "direct": "invesco-india-active-i-come-fund-direct-growth",
+  "regular": "invesco-india-active-income-fund-growth"
+ },
+ "F0011": {
+  "direct": "pgim-india-corporate-bond-direct-plan-growth",
+  "regular": "dhfl-pramerica-premier-bond-fund-growth"
+ },
+ "F0502": {
+  "direct": "invesco-india-banking-and-psu-debt-fund-direct-growth",
+  "regular": "invesco-india-bank-debt-fund-growth"
+ },
+ "F0586": {
+  "direct": "uti-liquid-cash-plan-direct-growth",
+  "regular": "uti-liquid-cash-plan-direct-growth"
+ },
+ "F0574": {
+  "direct": "canara-robeco-liquid-direct-growth",
+  "regular": null
+ },
+ "F0040": {
+  "direct": "bajaj-finserv-liquid-fund-direct-growth",
+  "regular": null
+ },
+ "F0047": {
+  "direct": "icici-prudential-liquid-fund-direct-plan-growth",
+  "regular": "icici-prudential-liquid-regular-growth"
+ },
+ "F0582": {
+  "direct": "kotak-liquid-direct-growth",
+  "regular": null
+ },
+ "F0659": {
+  "direct": "canara-robeco-short-term-fund-direct-growth",
+  "regular": "canara-robeco-yield-advantage-fund-growth"
+ },
+ "F0049": {
+  "direct": "lic-mf-liquid-fund-direct-growth",
+  "regular": "lic-mf-liquid-fund-growth"
+ },
+ "F0584": {
+  "direct": "mirae-asset-liquid-fund-direct-growth",
+  "regular": "mirae-asset-cash-management-fund-growth"
+ },
+ "F0057": {
+  "direct": "sbi-premier-liquid-fund-direct-growth",
+  "regular": null
+ },
+ "F0507": {
+  "direct": "sundaram-banking-and-psu-debt-fund-direct-growth",
+  "regular": "sundaram-flexible-fund-short-term-regular-growth"
+ },
+ "F0046": {
+  "direct": "hdfc-liquid-fund-direct-growth",
+  "regular": "hdfc-liquid-fund-growth"
+ },
+ "F0041": {
+  "direct": "idfc-cash-fund-direct-growth",
+  "regular": "idfc-cash-fund-regular-growth"
+ },
+ "F0619": {
+  "direct": "kotak-medium-to-long-term-fund-direct-growth",
+  "regular": "kotak-bond-scheme-regular-growth"
+ },
+ "F0013": {
+  "direct": "sundaram-flexible-fund-flexible-i-come-direct-growth",
+  "regular": "sundaram-flexible-fund-flexible-income-regular-growth"
+ },
+ "F0002": {
+  "direct": "hdfc-banking-and-psu-debt-fund-direct-growth",
+  "regular": "hdfc-banking-and-psu-debt-fund-regular-growth"
+ },
+ "F0602": {
+  "direct": "dsp-medium-term-direct-growth",
+  "regular": "dsp-blackrock-bond-fund-growth"
+ },
+ "F0494": {
+  "direct": "axis-banking-and-psu-debt-direct-growth",
+  "regular": "axis-banking-debt-fund-growth"
+ },
+ "F0048": {
+  "direct": "iti-liquid-fund-direct-growth",
+  "regular": null
+ },
+ "F0500": {
+  "direct": "hsbc-banking-and-psu-debt-fund-direct-growth",
+  "regular": null
+ },
+ "F0493": {
+  "direct": "aditya-birla-sun-life-banking-and-psu-debt-fund-direct-growth",
+  "regular": "birla-sun-life-treasury-optimizer-plan-regular-growth"
+ },
+ "F0540": {
+  "direct": "pgim-india-dynamic-term-fund-direct-growth",
+  "regular": "dhfl-pramerica-dynamic-bond-fund-growth"
+ },
+ "F0535": {
+  "direct": "jm-dynamic-term-fund-direct-growth",
+  "regular": "jm-floater-long-term-fund-growth"
+ },
+ "F0028": {
+  "direct": "quantum-dynamic-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0615": {
+  "direct": "hdfc-medium-to-long-term-fund-direct-growth",
+  "regular": "hdfc-income-fund-growth"
+ },
+ "F0621": {
+  "direct": "nippon-india-medium-to-long-term-fund-direct-growth",
+  "regular": "reliance-income-fund-growth-plan-growth"
+ },
+ "F0612": {
+  "direct": "bandhan-medium-to-long-term-fund-direct-growth",
+  "regular": "idfc-super-saver-income-fund-investment-regular-growth"
+ },
+ "F0532": {
+  "direct": "hsbc-dynamic-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0613": {
+  "direct": "canara-robeco-medium-to-long-term-direct-growth",
+  "regular": "canara-robeco-income-scheme-growth"
+ },
+ "F0564": {
+  "direct": "invesco-india-gilt-fund-direct-growth",
+  "regular": null
+ },
+ "F0566": {
+  "direct": "tata-gilt-fund-direct-growth",
+  "regular": "tata-gilt-securities-fund-regular-growth"
+ },
+ "F0031": {
+  "direct": "dsp-gilt-fund-direct-plan-growth",
+  "regular": "dsp-blackrock-government-securities-fund-growth"
+ },
+ "F0035": {
+  "direct": "nippon-india-gilt-fund-direct-growth",
+  "regular": "reliance-g-sec-fund-direct-growth"
+ },
+ "F0597": {
+  "direct": "sbi-long-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0032": {
+  "direct": "hdfc-gilt-fund-direct-growth",
+  "regular": "hdfc-gilt-fund-long-term-plan-growth"
+ },
+ "F0094": {
+  "direct": "nippon-india-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0036": {
+  "direct": "pgim-india-gilt-direct-plan-growth",
+  "regular": "dhfl-pramerica-gilt-fund-growth"
+ },
+ "F0092": {
+  "direct": "lic-mf-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0101": {
+  "direct": "union-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0645": {
+  "direct": "invesco-india-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0081": {
+  "direct": "aditya-birla-sun-life-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0093": {
+  "direct": "mahindra-manulife-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0097": {
+  "direct": "sbi-magnum-insta-cash-fund-liquid-floater-direct-growth",
+  "regular": null
+ },
+ "F0086": {
+  "direct": "edelweiss-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0088": {
+  "direct": "hdfc-overnight-fund-direct-growth",
+  "regular": "hdfc-cash-management-fund-call-plan-growth"
+ },
+ "F0098": {
+  "direct": "sundaram-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0596": {
+  "direct": "nippon-india-nivesh-lakshya-long-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0640": {
+  "direct": "canara-robeco-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0559": {
+  "direct": "canara-robeco-gilt-fund-direct-growth",
+  "regular": "canara-robeco-gilt-pgs-growth"
+ },
+ "F0653": {
+  "direct": "shriram-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0651": {
+  "direct": "nj-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0595": {
+  "direct": "mirae-asset-long-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0534": {
+  "direct": "iti-dynamic-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0037": {
+  "direct": "quant-gilt-fund-direct-growth",
+  "regular": null
+ },
+ "F0317": {
+  "direct": "franklin-india-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0685": {
+  "direct": "franklin-india-ultra-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0708": {
+  "direct": "franklin-india-ultra-short-to-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0029": {
+  "direct": "bajaj-finserv-gilt-fund-direct-growth",
+  "regular": null
+ },
+ "F0707": {
+  "direct": "edelweiss-ultra-short-to-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0204": {
+  "direct": "birla-sun-life-small-midcap-fund-direct-growth",
+  "regular": "birla-sun-life-small-midcap-fund-growth"
+ },
+ "F0614": {
+  "direct": "franklin-india-medium-to-long-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0229": {
+  "direct": "axis-flexi-cap-fund-direct-growth",
+  "regular": "axis-multicap-fund-regular-growth"
+ },
+ "F0381": {
+  "direct": "baroda-bnp-paribas-multi-asset-fund-direct-growth",
+  "regular": null
+ },
+ "F0165": {
+  "direct": "birla-sun-life-mid-cap-fund-plan-a-direct-growth",
+  "regular": "birla-sun-life-mid-cap-fund-plan-a-direct-growth"
+ },
+ "F0173": {
+  "direct": "lic-mf-midcap-fund-direct-growth",
+  "regular": null
+ },
+ "F0170": {
+  "direct": "franklin-india-mid-cap-fund-direct-growth",
+  "regular": "franklin-india-prima-fund-direct-growth"
+ },
+ "F0274": {
+  "direct": "invesco-india-multi-cap-fund-direct-growth",
+  "regular": "invesco-india-mid-n-small-cap-fund-growth"
+ },
+ "F0393": {
+  "direct": "tata-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0168": {
+  "direct": "dsp-blackrock-small-and-midcap-fund-direct-growth",
+  "regular": "dsp-blackrock-small-and-midcap-fund-regular-growth"
+ },
+ "F0135": {
+  "direct": "taurus-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0128": {
+  "direct": "pgim-india-flexi-cap-fund-direct-growth",
+  "regular": "dhfl-pramerica-diversified-equity-fund-regular-growth"
+ },
+ "F0118": {
+  "direct": "dsp-blackrock-equity-fund-direct-growth",
+  "regular": "dsp-blackrock-equity-fund-regular-dividend"
+ },
+ "F0199": {
+  "direct": "sundaram-multi-cap-fund-direct-growth",
+  "regular": "principal-growth-fund-growth"
+ },
+ "F0243": {
+  "direct": "axis-large-cap-fund-direct-growth",
+  "regular": "axis-equity-fund-growth"
+ },
+ "F0396": {
+  "direct": "aditya-birla-sun-life-aggressive-hybrid-fund-direct-growth",
+  "regular": "birla-sun-life-balanced-95-growth"
+ },
+ "F0301": {
+  "direct": "lic-mf-balanced-direct-growth",
+  "regular": "lic-mf-balanced-growth"
+ },
+ "F0192": {
+  "direct": "hdfc-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0221": {
+  "direct": "sbi-small-midcap-fund-direct-growth",
+  "regular": "sbi-small-midcap-fund-growth"
+ },
+ "F0214": {
+  "direct": "kotak-midcap-fund-direct-growth",
+  "regular": "kotak-midcap-fund-regular-growth"
+ },
+ "F0303": {
+  "direct": "pgim-india-aggressive-hybrid-equity-fund-direct-growth",
+  "regular": "dhfl-pramerica-balanced-advantage-fund-growth"
+ },
+ "F0019": {
+  "direct": "boi-axa-corporate-credit-spectrum-fund-direct-growth",
+  "regular": null
+ },
+ "F0281": {
+  "direct": "uti-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0156": {
+  "direct": "pgim-india-large-cap-fund-direct-growth",
+  "regular": "dhfl-pramerica-large-cap-fund-fund-growth"
+ },
+ "F0153": {
+  "direct": "lic-mf-growth-fund-direct-growth",
+  "regular": "lic-mf-growth-fund-growth"
+ },
+ "F0444": {
+  "direct": "uti-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0401": {
+  "direct": "groww-aggressive-hybrid-fund-direct-growth",
+  "regular": null
+ },
+ "F0133": {
+  "direct": "sundaram-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0289": {
+  "direct": "icici-prudential-small-cap-fund-direct-growth",
+  "regular": "icici-prudential-indo-asia-equity-fund-retail-growth"
+ },
+ "F0461": {
+  "direct": "axis-equity-savings-fund-direct-growth",
+  "regular": "axis-equity-saver-fund-regular-growth"
+ },
+ "F0435": {
+  "direct": "invesco-india-dynamic-equity-fund-direct-growth",
+  "regular": "invesco-india-dynamic-equity-fund-growth"
+ },
+ "F0305": {
+  "direct": "sundaram-aggressive-hybrid-fund-direct-growth",
+  "regular": "principal-balanced-fund-growth"
+ },
+ "F0177": {
+  "direct": "quant-mid-cap-fund-direct-growth",
+  "regular": "escorts-opportunities-fund-growth"
+ },
+ "F0306": {
+  "direct": "tata-aggressive-hybrid-fund-direct-growth",
+  "regular": "tata-balanced-fund-regular-growth"
+ },
+ "F0360": {
+  "direct": "union-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0131": {
+  "direct": "sbi-flexicap-fund-direct-growth",
+  "regular": "sbi-magnum-multi-cap-fund-growth"
+ },
+ "F0411": {
+  "direct": "shriram-aggressive-hybrid-fund-direct-growth",
+  "regular": "shriram-equity-and-debt-opportunities-fund-regular-growth"
+ },
+ "F0178": {
+  "direct": "sbi-mid-cap-direct-plan-growth",
+  "regular": "sbi-magnum-midcap-fund-growth"
+ },
+ "F0464": {
+  "direct": "invesco-india-equity-savings-fund-direct-growth",
+  "regular": null
+ },
+ "F0353": {
+  "direct": "pgim-india-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0212": {
+  "direct": "hdfc-small-cap-fund-direct-growth",
+  "regular": "hdfc-small-and-mid-cap-fund-growth"
+ },
+ "F0240": {
+  "direct": "nj-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0370": {
+  "direct": "lic-mf-equity-savings-fund-direct-growth",
+  "regular": null
+ },
+ "F0693": {
+  "direct": "nippon-india-ultra-short-term-fund-direct-growth",
+  "regular": "reliance-liquid-fund-cash-plan-growth"
+ },
+ "F0657": {
+  "direct": "bank-of-india-short-term-fund-direct-growth",
+  "regular": "boi-axa-short-term-income-fund-regular-growth"
+ },
+ "F0546": {
+  "direct": "bandhan-floating-interest-rates-fund-direct-growth",
+  "regular": null
+ },
+ "F0333": {
+  "direct": "bandhan-conservative-hybrid-fund-direct-plan-growth",
+  "regular": "idfc-monthly-income-plan-regular-growth"
+ },
+ "F0677": {
+  "direct": "aditya-birla-sun-life-ultra-short-term-direct-growth",
+  "regular": "birla-sun-life-savings-fund-regular-growth"
+ },
+ "F0624": {
+  "direct": "aditya-birla-sun-life-money-market-fund-direct-growth",
+  "regular": null
+ },
+ "F0440": {
+  "direct": "nj-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0658": {
+  "direct": "baroda-bnp-paribas-short-term-fund-direct-growth",
+  "regular": "baroda-pioneer-short-term-bond-fund-growth"
+ },
+ "F0547": {
+  "direct": "dsp-floating-interest-rates-fund-direct-growth",
+  "regular": null
+ },
+ "F0630": {
+  "direct": "hsbc-money-market-fund-direct-growth",
+  "regular": null
+ },
+ "F0635": {
+  "direct": "sbi-money-market-fund-direct-growth",
+  "regular": "sbi-savings-fund-growth"
+ },
+ "F0552": {
+  "direct": "nippon-india-floating-interest-rates-fund-direct-growth",
+  "regular": "reliance-floating-rate-fund-short-term-growth"
+ },
+ "F0700": {
+  "direct": "aditya-birla-sun-life-ultra-short-to-short-term-fund-direct-growth",
+  "regular": "birla-sun-life-cash-manager-regular-growth"
+ },
+ "F0331": {
+  "direct": "union-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0371": {
+  "direct": "nippon-india-equity-savings-fund-direct-growth",
+  "regular": "reliance-equity-savings-fund-regular-growth"
+ },
+ "F0631": {
+  "direct": "invesco-india-credit-opportunities-fund-direct-growth",
+  "regular": "invesco-india-credit-opportunities-fund-growth"
+ },
+ "F0670": {
+  "direct": "mirae-asset-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0315": {
+  "direct": "dsp-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0107": {
+  "direct": "hdfc-ultra-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0720": {
+  "direct": "sbi-ultra-short-to-short-term-fund-direct-growth",
+  "regular": "sbi-ultra-short-term-debt-fund-growth"
+ },
+ "F0724": {
+  "direct": "uti-ultra-short-to-short-term-fund-direct-growth",
+  "regular": "uti-treasury-advantage-fund-direct-growth"
+ },
+ "F0075": {
+  "direct": "pgim-india-money-market-fund-direct-growth",
+  "regular": null
+ },
+ "F0676": {
+  "direct": "uti-short-term-direct-growth",
+  "regular": "uti-short-term-i-come-fund-direct-growth"
+ },
+ "F0679": {
+  "direct": "bandhan-ultra-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0695": {
+  "direct": "sbi-ultra-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0372": {
+  "direct": "pgim-india-equity-savings-fund-direct-growth",
+  "regular": "dhfl-pramerica-equity-income-fund-growth"
+ },
+ "F0495": {
+  "direct": "bajaj-finserv-banking-and-psu-debt-fund-direct-growth",
+  "regular": null
+ },
+ "F0664": {
+  "direct": "invesco-india-short-term-fund-direct-growth",
+  "regular": "invesco-india-short-term-fund-growth"
+ },
+ "F0451": {
+  "direct": "axis-conservative-hybrid-fund-direct-growth",
+  "regular": "axis-income-saver-fund-growth"
+ },
+ "F0712": {
+  "direct": "invesco-india-ultra-short-to-short-term-fund-direct-growth",
+  "regular": "invesco-india-ultra-short-term-fund-growth"
+ },
+ "F0018": {
+  "direct": "bandhan-credit-risk-fund-direct-growth",
+  "regular": "idfc-credit-opportunities-fund-regular-growth"
+ },
+ "F0703": {
+  "direct": "bandhan-ultra-short-to-short-term-fund-direct-growth",
+  "regular": "idfc-ultra-short-term-fund-regular-growth"
+ },
+ "F0694": {
+  "direct": "pgim-india-ultra-short-term-direct-growth",
+  "regular": "dhfl-pramerica-ultra-short-term-fund-growth"
+ },
+ "F0682": {
+  "direct": "canara-robeco-treasury-advantage-fund-direct-growth",
+  "regular": "canara-robeco-treasury-advantage-fund-regular-growth"
+ },
+ "F0675": {
+  "direct": "trustmf-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0674": {
+  "direct": "tata-short-term-fund-direct-growth",
+  "regular": "tata-short-term-bond-fund-regular-growth"
+ },
+ "F0606": {
+  "direct": "invesco-india-medium-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0499": {
+  "direct": "edelweiss-banking-psu-debt-fund-direct-growth",
+  "regular": "edelweiss-banking-&-psu-debt-fund-regular-growth"
+ },
+ "F0104": {
+  "direct": "dsp-short-term-fund-direct-plan-growth",
+  "regular": "dsp-blackrock-short-term-fund-growth"
+ },
+ "F0420": {
+  "direct": "jm-arbitrage-advantage-fund-direct-growth",
+  "regular": "jm-arbitrage-advantage-fund-regular-growth"
+ },
+ "F0326": {
+  "direct": "parag-parikh-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0061": {
+  "direct": "trustmf-liquid-fund-direct-growth",
+  "regular": null
+ },
+ "F0573": {
+  "direct": "baroda-pioneer-liquid-fund-plan-b-direct-growth",
+  "regular": "baroda-pioneer-liquid-fund-plan-a-growth"
+ },
+ "F0505": {
+  "direct": "nippon-india-banking-and-psu-debt-fund-direct-growth",
+  "regular": "reliance-banking-psu-debt-fund-regular-growth"
+ },
+ "F0005": {
+  "direct": "birla-sun-life-short-term-fund-direct-growth",
+  "regular": "birla-sun-life-short-term-fund-regular-growth"
+ },
+ "F0581": {
+  "direct": "jm-high-liquidity-direct-growth",
+  "regular": "jm-high-liquidity-direct-growth"
+ },
+ "F0008": {
+  "direct": "hdfc-medium-term-opportunities-fund-direct-growth",
+  "regular": "hdfc-medium-term-opportunities-fund-growth"
+ },
+ "F0587": {
+  "direct": "whiteoak-capital-liquid-fund-direct-growth",
+  "regular": null
+ },
+ "F0504": {
+  "direct": "mirae-asset-banking-and-psu-debt-fund-direct-growth",
+  "regular": null
+ },
+ "F0054": {
+  "direct": "parag-parikh-liquid-fund-direct-growth",
+  "regular": null
+ },
+ "F0423": {
+  "direct": "nj-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0055": {
+  "direct": "quant-liquid-direct-plan-growth",
+  "regular": "escorts-liquid-plan-growth"
+ },
+ "F0610": {
+  "direct": "uti-medium-term-fund-direct-growth",
+  "regular": "uti-medium-term-fund-regular-growth"
+ },
+ "F0015": {
+  "direct": "trustmf-corporate-bond-fund-direct-growth",
+  "regular": null
+ },
+ "F0511": {
+  "direct": "canara-robeco-medium-term-opportunities-fund-direct-growth",
+  "regular": "canara-robeco-medium-term-opportunities-fund-regular-growth"
+ },
+ "F0531": {
+  "direct": "hdfc-dynamic-term-fund-direct-plan-growth",
+  "regular": "hdfc-high-interest-fund-dynamic-plan-growth"
+ },
+ "F0616": {
+  "direct": "hsbc-medium-to-long-term-fund-direct-growth",
+  "regular": "hsbc-income-fund-investment-plan-growth"
+ },
+ "F0623": {
+  "direct": "uti-medium-to-long-term-fund-direct-growth",
+  "regular": "uti-bond-fund-growth"
+ },
+ "F0085": {
+  "direct": "dsp-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0102": {
+  "direct": "uti-g-sec-short-term-plan-direct-growth",
+  "regular": "uti-g-sec-short-term-plan-growth"
+ },
+ "F0096": {
+  "direct": "quant-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0335": {
+  "direct": "lic-mf-monthly-i-come-plan-direct-cumulative",
+  "regular": "lic-mf-monthly-income-plan-cumulative"
+ },
+ "F0527": {
+  "direct": "baroda-bnp-paribas-dynamic-term-fund-direct-growth",
+  "regular": "bnp-paribas-flexi-debt-fund-growth"
+ },
+ "F0095": {
+  "direct": "pgim-india-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0100": {
+  "direct": "trustmf-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0643": {
+  "direct": "helios-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0647": {
+  "direct": "jm-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0563": {
+  "direct": "hsbc-gilt-fund-direct-growth",
+  "regular": null
+ },
+ "F0642": {
+  "direct": "groww-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0034": {
+  "direct": "kotak-gilt-investment-pf-trust-plan-direct-growth",
+  "regular": "kotak-gilt-investment-pf-trust-plan-direct-growth"
+ },
+ "F0560": {
+  "direct": "edelweiss-gilt-fund-direct-growth",
+  "regular": "edelweiss-govt-securities-fund-regular-growth"
+ },
+ "F0592": {
+  "direct": "hdfc-long-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0556": {
+  "direct": "aditya-birla-sun-life-gilt-fund-direct-plan-growth",
+  "regular": "birla-sun-life-gilt-plus-p-f-plan-regular-growth"
+ },
+ "F0589": {
+  "direct": "axis-long-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0530": {
+  "direct": "groww-dynamic-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0585": {
+  "direct": "shriram-liquid-fund-direct-growth",
+  "regular": null
+ },
+ "F0528": {
+  "direct": "canara-robeco-dynamic-term-fund-direct-growth",
+  "regular": "canara-robeco-dynamic-bond-fund-regular-growth"
+ },
+ "F0594": {
+  "direct": "kotak-long-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0654": {
+  "direct": "zerodha-case-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0020": {
+  "direct": "dsp-credit-risk-fund-direct-plan-growth",
+  "regular": "dsp-blackrock-income-opportunities-fund-regular-plan-growth"
+ },
+ "F0472": {
+  "direct": "axis-multi-asset-allocation-direct-plan-growth",
+  "regular": "axis-triple-advantage-fund-growth"
+ },
+ "F0176": {
+  "direct": "pgim-india-midcap-fund-direct-growth",
+  "regular": "dhfl-pramerica-midcap-opportunities-fund-regular-growth"
+ },
+ "F0200": {
+  "direct": "tata-multicap-fund-direct-growth",
+  "regular": null
+ },
+ "F0397": {
+  "direct": "axis-aggressive-hybrid-fund-direct-growth",
+  "regular": null
+ },
+ "F0184": {
+  "direct": "uti-mid-cap-fund-direct-growth",
+  "regular": "uti-mid-cap-fund-growth"
+ },
+ "F0181": {
+  "direct": "taurus-mid-cap-fund-direct-growth",
+  "regular": "taurus-discovery-fund-regular-growth"
+ },
+ "F0485": {
+  "direct": "shriram-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0197": {
+  "direct": "quant-multi-cap-fund-direct-growth",
+  "regular": "escorts-growth-plan-growth"
+ },
+ "F0599": {
+  "direct": "aditya-birla-sun-life-medium-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0140": {
+  "direct": "uti-equity-fund-direct-growth",
+  "regular": "uti-equity-fund-growth"
+ },
+ "F0223": {
+  "direct": "tata-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0545": {
+  "direct": "axis-floating-interest-rates-fund-direct-growth",
+  "regular": null
+ },
+ "F0607": {
+  "direct": "nippon-india-medium-term-fund-direct-growth",
+  "regular": "reliance-corporate-bond-fund-growth"
+ },
+ "F0605": {
+  "direct": "icici-prudential-medium-term-fund-direct-growth",
+  "regular": "icici-prudential-corporate-bond-fund-growth"
+ },
+ "F0402": {
+  "direct": "hdfc-aggressive-hybrid-fund-direct-plan-growth",
+  "regular": "hdfc-premier-multi-cap-fund-growth"
+ },
+ "F0600": {
+  "direct": "axis-medium-term-fund-direct-growth",
+  "regular": "axis-income-fund-growth"
+ },
+ "F0603": {
+  "direct": "hdfc-medium-term-fund-direct-growth",
+  "regular": "hdfc-high-interest-fund-short-term-plan-growth"
+ },
+ "F0604": {
+  "direct": "hsbc-medium-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0608": {
+  "direct": "sbi-medium-term-fund-direct-growth",
+  "regular": "sbi-regular-savings-fund-growth"
+ },
+ "F0376": {
+  "direct": "union-equity-savings-fund-direct-growth",
+  "regular": null
+ },
+ "F0132": {
+  "direct": "shriram-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0706": {
+  "direct": "dsp-ultra-short-to-short-term-fund-direct-growth",
+  "regular": "dsp-blackrock-ultra-short-term-fund-regular-growth"
+ },
+ "F0699": {
+  "direct": "whiteoak-capital-ultra-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0628": {
+  "direct": "dsp-money-market-fund-direct-plan-growth",
+  "regular": "dsp-blackrock-treasury-bill-fund-growth"
+ },
+ "F0442": {
+  "direct": "shriram-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0524": {
+  "direct": "aditya-birla-sun-life-dynamic-term-retail-fund-direct-growth",
+  "regular": "birla-sun-life-dynamic-bond-fund-retail-growth"
+ },
+ "F0312": {
+  "direct": "bank-of-india-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0622": {
+  "direct": "sbi-medium-to-long-term-fund-direct-growth",
+  "regular": "sbi-magnum-income-fund-growth"
+ },
+ "F0680": {
+  "direct": "bank-of-india-ultra-short-term-fund-direct-growth",
+  "regular": "boi-axa-treasury-advantage-fund-regular-growth"
+ },
+ "F0568": {
+  "direct": "iifl-liquid-fund-direct-growth",
+  "regular": "iifl-liquid-fund-regular-growth"
+ },
+ "F0016": {
+  "direct": "union-corporate-bond-fund-direct-growth",
+  "regular": null
+ },
+ "F0498": {
+  "direct": "dsp-banking-and-psu-debt-fund-direct-growth",
+  "regular": "dsp-blackrock-banking-psu-debt-fund-regular-growth"
+ },
+ "F0056": {
+  "direct": "quantum-liquid-fund-direct-growth",
+  "regular": null
+ },
+ "F0050": {
+  "direct": "motilal-oswal-liquid-fund-direct-growth",
+  "regular": null
+ },
+ "F0497": {
+  "direct": "canara-robeco-banking-and-psu-debt-fund-direct-growth",
+  "regular": null
+ },
+ "F0611": {
+  "direct": "aditya-birla-sun-life-medium-to-long-term-fund-direct-growth",
+  "regular": "birla-sun-life-income-plus-regular-growth"
+ },
+ "F0421": {
+  "direct": "mahindra-manulife-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0051": {
+  "direct": "navi-liquid-fund-direct-growth",
+  "regular": "peerless-liquid-fund-regular-growth"
+ },
+ "F0529": {
+  "direct": "dsp-dynamic-term-fund-direct-growth",
+  "regular": "dsp-blackrock-strategic-bond-fund-direct-growth"
+ },
+ "F0090": {
+  "direct": "iti-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0652": {
+  "direct": "samco-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0339": {
+  "direct": "sundaram-conservative-hybrid-fund-direct-plan-growth",
+  "regular": "sundaram-monthly-income-plan-aggressive-regular-growth"
+ },
+ "F0565": {
+  "direct": "lic-mf-g-sec-fund-direct-growth",
+  "regular": "lic-mf-g-sec-fund-growth"
+ },
+ "F0352": {
+  "direct": "motilal-oswal-balanced-advantage-fund-direct-growth",
+  "regular": "motilal-oswal-most-focused-dynamic-equity-fund-regular-growth"
+ },
+ "F0598": {
+  "direct": "uti-long-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0542": {
+  "direct": "union-dynamic-term-fund-direct-growth",
+  "regular": "union-kbc-dynamic-bond-fund-growth"
+ },
+ "F0424": {
+  "direct": "samco-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0039": {
+  "direct": "union-gilt-fund-direct-growth",
+  "regular": null
+ },
+ "F0067": {
+  "direct": "bank-of-india-money-market-fund-direct-growth",
+  "regular": null
+ },
+ "F0697": {
+  "direct": "union-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0446": {
+  "direct": "360-one-balanced-hybrid-fund-direct-growth",
+  "regular": null
+ },
+ "F0231": {
+  "direct": "helios-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0208": {
+  "direct": "baroda-bnp-paribas-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0449": {
+  "direct": "whiteoak-capital-balanced-hybrid-fund-direct-growth",
+  "regular": null
+ },
+ "F0220": {
+  "direct": "quantum-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0490": {
+  "direct": "icici-prudential-10-year-constant-maturity-gilt-fund-direct-growth",
+  "regular": "icici-prudential-constant-maturity-gilt-fund-regular-growth"
+ },
+ "F0492": {
+  "direct": "uti-10-year-constant-maturity-gilt-fund-direct-growth",
+  "regular": null
+ },
+ "F0489": {
+  "direct": "dsp-10-year-constant-maturity-gilt-fund-direct-growth",
+  "regular": "dsp-blackrock-constant-maturity-10y-g-sec-fund-regular-growth"
+ },
+ "F0491": {
+  "direct": "sbi-10-year-constant-maturity-gilt-fund-direct-growth",
+  "regular": "sbi-magnum-gilt-short-term-plan-growth"
+ },
+ "F0414": {
+  "direct": "groww-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0488": {
+  "direct": "bandhan-10-year-constant-maturity-gilt-fund-direct-growth",
+  "regular": "idfc-government-securities-fund-short-term-plan-regular-growth"
+ },
+ "F0291": {
+  "direct": "jm-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0477": {
+  "direct": "hsbc-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0378": {
+  "direct": "bajaj-finserv-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0390": {
+  "direct": "quantum-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0483": {
+  "direct": "mirae-asset-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0196": {
+  "direct": "pgim-india-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0432": {
+  "direct": "canara-robeco-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0191": {
+  "direct": "franklin-india-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0252": {
+  "direct": "samco-large-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0142": {
+  "direct": "bajaj-finserv-large-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0359": {
+  "direct": "unifi-dynamic-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0257": {
+  "direct": "helios-mid-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0186": {
+  "direct": "bajaj-finserv-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0062": {
+  "direct": "unifi-liquid-fund-direct-growth",
+  "regular": null
+ },
+ "F0637": {
+  "direct": "360-one-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0723": {
+  "direct": "union-ultra-short-to-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0201": {
+  "direct": "trustmf-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0388": {
+  "direct": "pgim-india-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0373": {
+  "direct": "quant-equity-savings-fund-direct-growth",
+  "regular": null
+ },
+ "F0235": {
+  "direct": "jioblackrock-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0330": {
+  "direct": "trustmf-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0470": {
+  "direct": "360-one-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0384": {
+  "direct": "franklin-india-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0287": {
+  "direct": "helios-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0713": {
+  "direct": "jioblackrock-ultra-short-to-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0060": {
+  "direct": "the-wealth-company-liquid-fund-direct-growth",
+  "regular": null
+ },
+ "F0641": {
+  "direct": "choice-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0684": {
+  "direct": "edelweiss-ultra-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0415": {
+  "direct": "helios-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0280": {
+  "direct": "the-wealth-company-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0480": {
+  "direct": "iti-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0241": {
+  "direct": "quantum-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0447": {
+  "direct": "sbi-balanced-hybrid-fund-direct-growth",
+  "regular": null
+ },
+ "F0341": {
+  "direct": "bajaj-finserv-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0285": {
+  "direct": "carnelian-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0467": {
+  "direct": "samco-equity-savings-fund-direct-growth",
+  "regular": null
+ },
+ "F0433": {
+  "direct": "helios-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0379": {
+  "direct": "bandhan-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0270": {
+  "direct": "dsp-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0441": {
+  "direct": "samco-dynamic-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0271": {
+  "direct": "groww-multicap-fund-direct-growth",
+  "regular": null
+ },
+ "F0380": {
+  "direct": "bank-of-india-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0195": {
+  "direct": "motilal-oswal-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0293": {
+  "direct": "mirae-asset-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0646": {
+  "direct": "jioblackrock-overnight-fund-direct-growth",
+  "regular": null
+ },
+ "F0580": {
+  "direct": "jioblackrock-liquid-fund-direct-growth",
+  "regular": null
+ },
+ "F0286": {
+  "direct": "groww-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0265": {
+  "direct": "samco-mid-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0665": {
+  "direct": "jioblackrock-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0255": {
+  "direct": "bank-of-india-mid-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0138": {
+  "direct": "unifi-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0294": {
+  "direct": "samco-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0629": {
+  "direct": "groww-money-market-fund-direct-growth",
+  "regular": null
+ },
+ "F0043": {
+  "direct": "capitalmind-liquid-fund-direct-growth",
+  "regular": null
+ },
+ "F0203": {
+  "direct": "abakkus-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0382": {
+  "direct": "capitalmind-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0127": {
+  "direct": "old-bridge-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0571": {
+  "direct": "ask-liquid-fund-direct-growth",
+  "regular": null
+ },
+ "F0111": {
+  "direct": "abakkus-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0358": {
+  "direct": "the-wealth-company-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0660": {
+  "direct": "franklin-india-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0266": {
+  "direct": "the-wealth-company-mid-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0436": {
+  "direct": "jioblackrock-balanced-advantage-fund-direct-growth",
+  "regular": null
+ },
+ "F0392": {
+  "direct": "sundaram-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0154": {
+  "direct": "motilal-oswal-large-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0137": {
+  "direct": "trustmf-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0395": {
+  "direct": "union-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0479": {
+  "direct": "invesco-india-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0279": {
+  "direct": "samco-multi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0469": {
+  "direct": "whiteoak-capital-equity-savings-fund-direct-growth",
+  "regular": null
+ },
+ "F0482": {
+  "direct": "mahindra-manulife-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0354": {
+  "direct": "parag-parikh-dynamic-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0216": {
+  "direct": "motilal-oswal-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0386": {
+  "direct": "lic-mf-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0562": {
+  "direct": "groww-gilt-fund-direct-growth",
+  "regular": null
+ },
+ "F0117": {
+  "direct": "capitalmind-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0205": {
+  "direct": "bajaj-finserv-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0632": {
+  "direct": "jioblackrock-money-market-fund-direct-growth",
+  "regular": null
+ },
+ "F0473": {
+  "direct": "canara-robeco-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0475": {
+  "direct": "groww-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0363": {
+  "direct": "bajaj-finserv-equity-savings-fund-direct-growth",
+  "regular": null
+ },
+ "F0419": {
+  "direct": "jioblackrock-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0136": {
+  "direct": "the-wealth-company-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0426": {
+  "direct": "the-wealth-company-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0394": {
+  "direct": "the-wealth-company-multi-asset-allocation-fund-direct-growth",
+  "regular": null
+ },
+ "F0324": {
+  "direct": "old-bridge-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0569": {
+  "direct": "abakkus-liquid-fund-direct-growth",
+  "regular": null
+ },
+ "F0182": {
+  "direct": "trustmf-mid-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0636": {
+  "direct": "shriram-money-market-fund-direct-growth",
+  "regular": null
+ },
+ "F0702": {
+  "direct": "bajaj-finserv-ultra-short-to-short-term-fund-direct-growth",
+  "regular": null
+ },
+ "F0314": {
+  "direct": "capitalmind-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0157": {
+  "direct": "parag-parikh-large-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0412": {
+  "direct": "whiteoak-capital-aggressive-hybrid-fund-direct-growth",
+  "regular": null
+ },
+ "F0224": {
+  "direct": "the-wealth-company-small-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0248": {
+  "direct": "jioblackrock-large-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0429": {
+  "direct": "zerodha-case-arbitrage-fund-direct-growth",
+  "regular": null
+ },
+ "F0575": {
+  "direct": "carnelian-liquid-fund-direct-growth",
+  "regular": null
+ },
+ "F0448": {
+  "direct": "uti-balanced-hybrid-fund-direct-growth",
+  "regular": null
+ },
+ "F0228": {
+  "direct": "alphagrep-flexi-cap-fund-direct-growth",
+  "regular": null
+ },
+ "F0650": {
+  "direct": "monarch-overnight-fund-direct-growth",
+  "regular": null
+ }
+}
