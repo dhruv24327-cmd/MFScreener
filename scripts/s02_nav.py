@@ -71,6 +71,12 @@ def fetch(code):
         except Exception:
             pass
     navs.sort()
+    # mfapi.in can lag AMFI by a day: add AMFI's newest NAV when it is newer and close (<= 4 days)
+    if navs and code in LATEST:
+        ld, lv = LATEST[code]
+        last = dt.date.fromisoformat(navs[-1][0])
+        if last < ld and (ld - last).days <= 4 and lv > 0:
+            navs.append([ld.isoformat(), lv])
     json.dump({"meta": d.get("meta", {}), "nav": navs}, open(out, "w"))
     return code, len(navs)
 
