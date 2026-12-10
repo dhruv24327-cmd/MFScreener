@@ -4,7 +4,6 @@ data/nav/
 data/raw/
 data/groww/
 data/groww_nav/
-data/wayback/
 data/*_log.txt
 data/universe_before_*.json
 data/validation.json

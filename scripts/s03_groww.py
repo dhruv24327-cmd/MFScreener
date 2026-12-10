@@ -1,10 +1,12 @@
 """Step 3: Groww public fund data -> current managers (with start dates), current holdings
 (sector, instrument, rating), AUM, expense ratio, benchmark, vendor 3Y risk stats & ranks.
-Cached as data/groww/<search_id>.json."""
+Cached as data/groww/<search_id>.json.
+--refresh: download the listing and every fund page again (monthly job)."""
 import json, os, sys, time, urllib.parse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from common import DATA, GROWW, http_json
 
+REFRESH = "--refresh" in sys.argv
 universe = json.load(open(os.path.join(DATA, "universe.json")))
 code2fund = {}
 for f in universe:
@@ -13,7 +15,7 @@ for f in universe:
 
 # 1) listing of all schemes (Direct growth plans) -> map AMFI scheme_code -> groww search id
 lst_path = os.path.join(GROWW, "_listing.json")
-if not os.path.exists(lst_path):
+if REFRESH or not os.path.exists(lst_path):
     allrows, page = [], 0
     while True:
         url = ("https://groww.in/v1/api/search/v1/derived/scheme?available_for_investment=true"
@@ -39,7 +41,7 @@ print("matched funds", len(fund2slug), "of", len(universe))
 
 def fetch(slug):
     out = os.path.join(GROWW, urllib.parse.quote(slug, safe="") + ".json")
-    if os.path.exists(out):
+    if os.path.exists(out) and not REFRESH:
         return json.load(open(out, encoding="utf-8"))
     d = http_json("https://groww.in/v1/api/data/mf/web/v4/scheme/search/" + urllib.parse.quote(slug))
     json.dump(d, open(out, "w", encoding="utf-8"))

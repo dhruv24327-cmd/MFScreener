@@ -373,6 +373,20 @@ for x in MS.get("sector_change", []):
     if x["years_ago"] == 1 and x["dimension"] == "equity_sector":
         SECT_1Y[x["fund_id"]][x["bucket"]] = rnd(x["weight_then"], 4)
         TURN_1Y[x["fund_id"]] += abs(x["change_pp"]) / 2
+# Funds with no archived page a year ago: use the monthly holdings snapshot from 11-13 months back
+SNAP_DIR = os.path.join(DATA, "holdings_snapshots")
+if os.path.isdir(SNAP_DIR):
+    asof_m = int(ASOF.isoformat()[:4]) * 12 + int(ASOF.isoformat()[5:7])
+    olds = sorted(fn for fn in os.listdir(SNAP_DIR)
+                  if fn.endswith(".json") and 11 <= asof_m - (int(fn[:4]) * 12 + int(fn[5:7])) <= 13)
+    if olds:
+        old = json.load(open(os.path.join(SNAP_DIR, olds[-1]), encoding="utf-8"))["funds"]
+        for fid, now in SECT_NOW.items():
+            then = old.get(fid, {}).get("equity_sector")
+            if fid in TURN_1Y or not then or not now:
+                continue
+            SECT_1Y[fid] = {k: rnd(v, 4) for k, v in then.items()}
+            TURN_1Y[fid] = sum(abs(now.get(k, 0) - then.get(k, 0)) for k in set(now) | set(then)) / 2
 
 # ------------------------------------------------------------------ assemble
 cats = {}

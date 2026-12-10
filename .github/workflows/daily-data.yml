@@ -60,12 +60,16 @@ jobs:
         working-directory: scripts
         run: python -u s09_app_export.py   # exit 2 = a gate failed: nothing is published, last good data stays
 
-      - name: Keep fund IDs stable (commit the universe back)
+      - name: Commit the universe back and record the run (keeps the schedule alive)
         run: |
+          # GitHub turns off scheduled workflows in a public repo after 60 days with no commits.
+          # data/last_run.json changes on every run, so each run makes one small commit.
+          python -c "import json; m=json.load(open('output/app/meta.json')); json.dump({k: m[k] for k in ('as_of','generated_at','fund_count','plan_count')}, open('data/last_run.json','w'), indent=1)"
           git config user.name "fund-data-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/universe.json data/code_labels.json
-          git diff --cached --quiet || (git commit -m "Update fund universe [skip ci]" && git push)
+          git add data/universe.json data/code_labels.json data/last_run.json
+          git diff --cached --quiet || git commit -m "Daily data run [skip ci]"
+          git pull --rebase && git push
 
       - uses: actions/upload-pages-artifact@v3
         with:

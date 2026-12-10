@@ -1,0 +1,61 @@
+# Refreshes fund managers, holdings, sector weights, AUM and expense ratios once a month (from Groww's public pages),
+# saves a monthly holdings snapshot, and commits the result. The next daily run publishes it.
+# Fund houses publish month-end portfolios by about the 10th, so this runs on the 12th.
+name: Monthly managers and holdings
+
+on:
+  schedule:
+    - cron: "30 21 11 * *"   # 12th of each month, 03:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monthly-holdings
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore NAV cache (saved by the daily job)
+        uses: actions/cache/restore@v4
+        with:
+          path: data/nav
+          key: nav-none
+          restore-keys: nav-
+
+      - name: Keep a copy of the current file (for the coverage gate)
+        run: cp data/mgr_sector.json "$RUNNER_TEMP/prev_mgr_sector.json"
+
+      - name: 1. Download every fund page from Groww again
+        working-directory: scripts
+        run: python -u s03_groww.py --refresh
+
+      - name: 2. Fund list and NAV dates
+        working-directory: scripts
+        run: python -u s04_compute.py
+
+      - name: 3. Managers, tenure and sector weights
+        working-directory: scripts
+        run: python -u s06_mgr_sector.py
+
+      - name: 4. Coverage gate and monthly holdings snapshot
+        working-directory: scripts
+        run: python -u s10_holdings_snapshot.py "$RUNNER_TEMP/prev_mgr_sector.json"   # exit 2 = keep the old file
+
+      - name: Commit the new files
+        run: |
+          git config user.name "fund-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/mgr_sector.json data/groww_map.json data/funds.json data/compute_meta.json data/holdings_snapshots
+          git diff --cached --quiet || git commit -m "Monthly managers and holdings refresh [skip ci]"
+          git pull --rebase && git push
