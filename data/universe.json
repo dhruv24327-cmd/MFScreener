@@ -23641,6 +23641,24 @@
   "fund_id": "F1305"
  },
  {
+  "fund_name": "quant Nifty Next 50 Index Fund",
+  "amc": "quant Mutual Fund",
+  "group": "Passive",
+  "category": "Index Fund - Equity",
+  "amfi_category": "Index Funds - Equity Funds",
+  "regular_codes": [
+   "154936"
+  ],
+  "direct_codes": [
+   "154935"
+  ],
+  "label_source": {
+   "154935": "AMFI",
+   "154936": "AMFI"
+  },
+  "fund_id": "F1776"
+ },
+ {
   "fund_name": "UTI - Nifty Next 50 Index Fund",
   "amc": "UTI Mutual Fund",
   "group": "Passive",
