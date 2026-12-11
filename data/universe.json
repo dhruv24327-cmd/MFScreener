@@ -21898,6 +21898,24 @@
   "fund_id": "F1208"
  },
  {
+  "fund_name": "DSP CRISIL-IBX Financial Services 9 to 12 Months Debt Index Fund",
+  "amc": "DSP Mutual Fund",
+  "group": "Passive",
+  "category": "Index Fund - Debt",
+  "amfi_category": "Index Funds - Debt Funds",
+  "regular_codes": [
+   "154946"
+  ],
+  "direct_codes": [
+   "154948"
+  ],
+  "label_source": {
+   "154946": "AMFI",
+   "154948": "AMFI"
+  },
+  "fund_id": "F1777"
+ },
+ {
   "fund_name": "HSBC CRISIL IBX 50:50 Gilt Plus SDL Apr 2028 Index Fund",
   "amc": "HSBC Mutual Fund",
   "group": "Passive",
@@ -22004,6 +22022,24 @@
    "150790": "AMFI"
   },
   "fund_id": "F1214"
+ },
+ {
+  "fund_name": "Mirae Asset CRISIL-IBX Financial Services 3-6 Months Debt Index Fund",
+  "amc": "Mirae Asset Mutual Fund",
+  "group": "Passive",
+  "category": "Index Fund - Debt",
+  "amfi_category": "Index Funds - Debt Funds",
+  "regular_codes": [
+   "154997"
+  ],
+  "direct_codes": [
+   "154996"
+  ],
+  "label_source": {
+   "154996": "AMFI",
+   "154997": "AMFI"
+  },
+  "fund_id": "F1778"
  },
  {
   "fund_name": "Mirae Asset CRISIL-IBX Financial Services 9-12 Months Debt Index Fund",
