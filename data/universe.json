@@ -534,24 +534,6 @@
   "fund_id": "F0028"
  },
  {
-  "fund_name": "Bajaj Finserv Gilt Fund",
-  "amc": "Bajaj Finserv Mutual Fund",
-  "group": "Debt",
-  "category": "Gilt",
-  "amfi_category": "Debt Scheme - Gilt Fund",
-  "regular_codes": [
-   "153211"
-  ],
-  "direct_codes": [
-   "153206"
-  ],
-  "label_source": {
-   "153206": "AMFI",
-   "153211": "AMFI"
-  },
-  "fund_id": "F0029"
- },
- {
   "fund_name": "Bandhan Gilt Fund",
   "amc": "Bandhan Mutual Fund",
   "group": "Debt",
@@ -624,28 +606,6 @@
    "100369": "AMFI"
   },
   "fund_id": "F0033"
- },
- {
-  "fund_name": "Kotak Gilt Fund",
-  "amc": "Kotak Mahindra Mutual Fund",
-  "group": "Debt",
-  "category": "Gilt",
-  "amfi_category": "Debt Scheme - Gilt Fund",
-  "regular_codes": [
-   "100281",
-   "100265"
-  ],
-  "direct_codes": [
-   "119757",
-   "119759"
-  ],
-  "label_source": {
-   "100281": "AMFI",
-   "119757": "AMFI",
-   "100265": "AMFI",
-   "119759": "AMFI"
-  },
-  "fund_id": "F0034"
  },
  {
   "fund_name": "Nippon India Gilt Fund",
@@ -742,24 +702,6 @@
    "150405": "AMFI"
   },
   "fund_id": "F0039"
- },
- {
-  "fund_name": "Bajaj Finserv Liquid Fund",
-  "amc": "Bajaj Finserv Mutual Fund",
-  "group": "Debt",
-  "category": "Liquid",
-  "amfi_category": "Debt Scheme - Liquid Fund",
-  "regular_codes": [
-   "151837"
-  ],
-  "direct_codes": [
-   "151833"
-  ],
-  "label_source": {
-   "151833": "AMFI",
-   "151837": "AMFI"
-  },
-  "fund_id": "F0040"
  },
  {
   "fund_name": "BANDHAN LIQUID Fund",
@@ -1500,24 +1442,6 @@
    "145481": "AMFI"
   },
   "fund_id": "F0081"
- },
- {
-  "fund_name": "Bajaj Finserv Overnight Fund",
-  "amc": "Bajaj Finserv Mutual Fund",
-  "group": "Debt",
-  "category": "Overnight",
-  "amfi_category": "Debt Scheme - Overnight Fund",
-  "regular_codes": [
-   "151851"
-  ],
-  "direct_codes": [
-   "151849"
-  ],
-  "label_source": {
-   "151849": "AMFI",
-   "151851": "AMFI"
-  },
-  "fund_id": "F0082"
  },
  {
   "fund_name": "BANDHAN Overnight Fund",
@@ -5231,60 +5155,6 @@
    "147929": "AMFI"
   },
   "fund_id": "F0810"
- },
- {
-  "fund_name": "Bajaj Finserv Banking and Financial Services Fund",
-  "amc": "Bajaj Finserv Mutual Fund",
-  "group": "Equity",
-  "category": "Sectoral / Thematic",
-  "amfi_category": "Equity Scheme - Sectoral/ Thematic",
-  "regular_codes": [
-   "153935"
-  ],
-  "direct_codes": [
-   "153937"
-  ],
-  "label_source": {
-   "153937": "AMFI",
-   "153935": "AMFI"
-  },
-  "fund_id": "F0811"
- },
- {
-  "fund_name": "Bajaj Finserv Consumption Fund",
-  "amc": "Bajaj Finserv Mutual Fund",
-  "group": "Equity",
-  "category": "Sectoral / Thematic",
-  "amfi_category": "Equity Scheme - Sectoral/ Thematic",
-  "regular_codes": [
-   "153072"
-  ],
-  "direct_codes": [
-   "153075"
-  ],
-  "label_source": {
-   "153075": "AMFI",
-   "153072": "AMFI"
-  },
-  "fund_id": "F0812"
- },
- {
-  "fund_name": "Bajaj Finserv Healthcare Fund",
-  "amc": "Bajaj Finserv Mutual Fund",
-  "group": "Equity",
-  "category": "Sectoral / Thematic",
-  "amfi_category": "Equity Scheme - Sectoral/ Thematic",
-  "regular_codes": [
-   "153155"
-  ],
-  "direct_codes": [
-   "153157"
-  ],
-  "label_source": {
-   "153157": "AMFI",
-   "153155": "AMFI"
-  },
-  "fund_id": "F0813"
  },
  {
   "fund_name": "Bank of India Banking & Financial Services Fund",
@@ -10697,6 +10567,24 @@
   "fund_id": "F0282"
  },
  {
+  "fund_name": "Bajaj Finserv Banking and Financial Services Fund",
+  "amc": "Bajaj Finserv Mutual Fund",
+  "group": "Equity",
+  "category": "Sectoral / Thematic",
+  "amfi_category": "Equity Schemes - Sectoral Fund",
+  "regular_codes": [
+   "153935"
+  ],
+  "direct_codes": [
+   "153937"
+  ],
+  "label_source": {
+   "153937": "AMFI",
+   "153935": "AMFI"
+  },
+  "fund_id": "F0811"
+ },
+ {
   "fund_name": "BANDHAN FINANCIAL SERVICES FUND",
   "amc": "Bandhan Mutual Fund",
   "group": "Equity",
@@ -11433,6 +11321,60 @@
    "153621": "AMFI"
   },
   "fund_id": "F1061"
+ },
+ {
+  "fund_name": "Bajaj Finserv Business Cycle Fund",
+  "amc": "Bajaj Finserv Mutual Fund",
+  "group": "Equity",
+  "category": "Sectoral / Thematic",
+  "amfi_category": "Equity Schemes - Thematic Fund",
+  "regular_codes": [
+   "154806"
+  ],
+  "direct_codes": [
+   "154808"
+  ],
+  "label_source": {
+   "154808": "AMFI",
+   "154806": "AMFI"
+  },
+  "fund_id": "F1779"
+ },
+ {
+  "fund_name": "Bajaj Finserv Consumption Fund",
+  "amc": "Bajaj Finserv Mutual Fund",
+  "group": "Equity",
+  "category": "Sectoral / Thematic",
+  "amfi_category": "Equity Schemes - Thematic Fund",
+  "regular_codes": [
+   "153072"
+  ],
+  "direct_codes": [
+   "153075"
+  ],
+  "label_source": {
+   "153075": "AMFI",
+   "153072": "AMFI"
+  },
+  "fund_id": "F0812"
+ },
+ {
+  "fund_name": "Bajaj Finserv Healthcare Fund",
+  "amc": "Bajaj Finserv Mutual Fund",
+  "group": "Equity",
+  "category": "Sectoral / Thematic",
+  "amfi_category": "Equity Schemes - Thematic Fund",
+  "regular_codes": [
+   "153155"
+  ],
+  "direct_codes": [
+   "153157"
+  ],
+  "label_source": {
+   "153157": "AMFI",
+   "153155": "AMFI"
+  },
+  "fund_id": "F0813"
  },
  {
   "fund_name": "Bandhan Business Cycle Fund",
@@ -15434,24 +15376,6 @@
   "fund_id": "F0377"
  },
  {
-  "fund_name": "Bajaj Finserv Multi Asset Allocation Fund",
-  "amc": "Bajaj Finserv Mutual Fund",
-  "group": "Hybrid",
-  "category": "Multi Asset Allocation",
-  "amfi_category": "Hybrid Scheme - Multi Asset Allocation",
-  "regular_codes": [
-   "152642"
-  ],
-  "direct_codes": [
-   "152639"
-  ],
-  "label_source": {
-   "152639": "AMFI",
-   "152642": "AMFI"
-  },
-  "fund_id": "F0378"
- },
- {
   "fund_name": "BANDHAN MULTI ASSET ALLOCATION FUND",
   "amc": "Bandhan Mutual Fund",
   "group": "Hybrid",
@@ -17129,6 +17053,24 @@
   "fund_id": "F0472"
  },
  {
+  "fund_name": "Bajaj Finserv Multi Asset Allocation Fund",
+  "amc": "Bajaj Finserv Mutual Fund",
+  "group": "Hybrid",
+  "category": "Multi Asset Allocation",
+  "amfi_category": "Hybrid Schemes - Multi Asset Allocation Fund",
+  "regular_codes": [
+   "152642"
+  ],
+  "direct_codes": [
+   "152639"
+  ],
+  "label_source": {
+   "152639": "AMFI",
+   "152642": "AMFI"
+  },
+  "fund_id": "F0378"
+ },
+ {
   "fund_name": "Baroda BNP Paribas Multi Asset Allocation Fund",
   "amc": "Baroda BNP Paribas Mutual Fund",
   "group": "Hybrid",
@@ -18701,6 +18643,24 @@
   "fund_id": "F0557"
  },
  {
+  "fund_name": "Bajaj Finserv Gilt Fund",
+  "amc": "Bajaj Finserv Mutual Fund",
+  "group": "Debt",
+  "category": "Gilt",
+  "amfi_category": "Income/Debt Oriented Schemes - Gilt Fund",
+  "regular_codes": [
+   "153211"
+  ],
+  "direct_codes": [
+   "153206"
+  ],
+  "label_source": {
+   "153206": "AMFI",
+   "153211": "AMFI"
+  },
+  "fund_id": "F0029"
+ },
+ {
   "fund_name": "BARODA BNP PARIBAS GILT FUND",
   "amc": "Baroda BNP Paribas Mutual Fund",
   "group": "Debt",
@@ -18825,6 +18785,28 @@
    "107477": "AMFI"
   },
   "fund_id": "F0564"
+ },
+ {
+  "fund_name": "Kotak Gilt Fund",
+  "amc": "Kotak Mahindra Mutual Fund",
+  "group": "Debt",
+  "category": "Gilt",
+  "amfi_category": "Income/Debt Oriented Schemes - Gilt Fund",
+  "regular_codes": [
+   "100281",
+   "100265"
+  ],
+  "direct_codes": [
+   "119757",
+   "119759"
+  ],
+  "label_source": {
+   "100281": "AMFI",
+   "119757": "AMFI",
+   "100265": "AMFI",
+   "119759": "AMFI"
+  },
+  "fund_id": "F0034"
  },
  {
   "fund_name": "LIC MF Gilt Fund",
@@ -18975,6 +18957,24 @@
    "112713": "Groww label"
   },
   "fund_id": "F0572"
+ },
+ {
+  "fund_name": "Bajaj Finserv Liquid Fund",
+  "amc": "Bajaj Finserv Mutual Fund",
+  "group": "Debt",
+  "category": "Liquid",
+  "amfi_category": "Income/Debt Oriented Schemes - Liquid Fund",
+  "regular_codes": [
+   "151837"
+  ],
+  "direct_codes": [
+   "151833"
+  ],
+  "label_source": {
+   "151833": "AMFI",
+   "151837": "AMFI"
+  },
+  "fund_id": "F0040"
  },
  {
   "fund_name": "BARODA BNP PARIBAS LIQUID FUND",
@@ -20218,6 +20218,24 @@
    "146678": "AMFI"
   },
   "fund_id": "F0638"
+ },
+ {
+  "fund_name": "Bajaj Finserv Overnight Fund",
+  "amc": "Bajaj Finserv Mutual Fund",
+  "group": "Debt",
+  "category": "Overnight",
+  "amfi_category": "Income/Debt Oriented Schemes - Overnight Fund",
+  "regular_codes": [
+   "151851"
+  ],
+  "direct_codes": [
+   "151849"
+  ],
+  "label_source": {
+   "151849": "AMFI",
+   "151851": "AMFI"
+  },
+  "fund_id": "F0082"
  },
  {
   "fund_name": "Baroda BNP Paribas Overnight Fund",
@@ -22775,6 +22793,24 @@
    "152950": "AMFI"
   },
   "fund_id": "F1255"
+ },
+ {
+  "fund_name": "Bandhan Nifty Commodities Index Fund",
+  "amc": "Bandhan Mutual Fund",
+  "group": "Passive",
+  "category": "Index Fund - Equity",
+  "amfi_category": "Index Funds - Equity Funds",
+  "regular_codes": [
+   "154918"
+  ],
+  "direct_codes": [
+   "154917"
+  ],
+  "label_source": {
+   "154917": "AMFI",
+   "154918": "AMFI"
+  },
+  "fund_id": "F1780"
  },
  {
   "fund_name": "Choice Nifty 50 Index Fund",
