@@ -1334,24 +1334,6 @@
   "fund_id": "F0075"
  },
  {
-  "fund_name": "Sundaram Money Market Fund",
-  "amc": "Sundaram Mutual Fund",
-  "group": "Debt",
-  "category": "Money Market",
-  "amfi_category": "Debt Scheme - Money Market Fund",
-  "regular_codes": [
-   "145042"
-  ],
-  "direct_codes": [
-   "145050"
-  ],
-  "label_source": {
-   "145050": "AMFI",
-   "145042": "AMFI"
-  },
-  "fund_id": "F0076"
- },
- {
   "fund_name": "Tata Money Market Fund",
   "amc": "Tata Mutual Fund",
   "group": "Debt",
@@ -1728,24 +1710,6 @@
    "101206": "AMFI"
   },
   "fund_id": "F0097"
- },
- {
-  "fund_name": "Sundaram Overnight Fund",
-  "amc": "Sundaram Mutual Fund",
-  "group": "Debt",
-  "category": "Overnight",
-  "amfi_category": "Debt Scheme - Overnight Fund",
-  "regular_codes": [
-   "146959"
-  ],
-  "direct_codes": [
-   "146963"
-  ],
-  "label_source": {
-   "146963": "AMFI",
-   "146959": "AMFI"
-  },
-  "fund_id": "F0098"
  },
  {
   "fund_name": "Tata Overnight Fund",
@@ -2881,24 +2845,6 @@
    "144902": "AMFI"
   },
   "fund_id": "F0132"
- },
- {
-  "fund_name": "Sundaram Flexicap Fund",
-  "amc": "Sundaram Mutual Fund",
-  "group": "Equity",
-  "category": "Flexi Cap",
-  "amfi_category": "Equity Scheme - Flexi Cap Fund",
-  "regular_codes": [
-   "150568"
-  ],
-  "direct_codes": [
-   "150571"
-  ],
-  "label_source": {
-   "150571": "AMFI",
-   "150568": "AMFI"
-  },
-  "fund_id": "F0133"
  },
  {
   "fund_name": "Tata Flexi Cap Fund",
@@ -4093,24 +4039,6 @@
    "103504": "AMFI"
   },
   "fund_id": "F0159"
- },
- {
-  "fund_name": "Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund)",
-  "amc": "Sundaram Mutual Fund",
-  "group": "Equity",
-  "category": "Large Cap",
-  "amfi_category": "Equity Scheme - Large Cap Fund",
-  "regular_codes": [
-   "148504"
-  ],
-  "direct_codes": [
-   "148507"
-  ],
-  "label_source": {
-   "148507": "AMFI",
-   "148504": "AMFI"
-  },
-  "fund_id": "F0160"
  },
  {
   "fund_name": "Tata Large Cap Fund",
@@ -7411,24 +7339,6 @@
   "fund_id": "F0938"
  },
  {
-  "fund_name": "Sundaram Business Cycle Fund",
-  "amc": "Sundaram Mutual Fund",
-  "group": "Equity",
-  "category": "Sectoral / Thematic",
-  "amfi_category": "Equity Scheme - Sectoral/ Thematic",
-  "regular_codes": [
-   "152678"
-  ],
-  "direct_codes": [
-   "152677"
-  ],
-  "label_source": {
-   "152677": "AMFI",
-   "152678": "AMFI"
-  },
-  "fund_id": "F0939"
- },
- {
   "fund_name": "Sundaram Consumption Fund (Formerly Known as Sundaram Rural and Consumption Fund)",
   "amc": "Sundaram Mutual Fund",
   "group": "Equity",
@@ -7481,42 +7391,6 @@
    "129213": "AMFI"
   },
   "fund_id": "F0942"
- },
- {
-  "fund_name": "Sundaram Multi-Factor Fund",
-  "amc": "Sundaram Mutual Fund",
-  "group": "Equity",
-  "category": "Sectoral / Thematic",
-  "amfi_category": "Equity Scheme - Sectoral/ Thematic",
-  "regular_codes": [
-   "153667"
-  ],
-  "direct_codes": [
-   "153669"
-  ],
-  "label_source": {
-   "153669": "AMFI",
-   "153667": "AMFI"
-  },
-  "fund_id": "F0943"
- },
- {
-  "fund_name": "Sundaram Services Fund",
-  "amc": "Sundaram Mutual Fund",
-  "group": "Equity",
-  "category": "Sectoral / Thematic",
-  "amfi_category": "Equity Scheme - Sectoral/ Thematic",
-  "regular_codes": [
-   "144838"
-  ],
-  "direct_codes": [
-   "144835"
-  ],
-  "label_source": {
-   "144835": "AMFI",
-   "144838": "AMFI"
-  },
-  "fund_id": "F0944"
  },
  {
   "fund_name": "Tata Banking & Financial Services Fund",
@@ -9377,6 +9251,24 @@
   "fund_id": "F0241"
  },
  {
+  "fund_name": "Sundaram Flexicap Fund",
+  "amc": "Sundaram Mutual Fund",
+  "group": "Equity",
+  "category": "Flexi Cap",
+  "amfi_category": "Equity Schemes - Flexi Cap Fund",
+  "regular_codes": [
+   "150568"
+  ],
+  "direct_codes": [
+   "150571"
+  ],
+  "label_source": {
+   "150571": "AMFI",
+   "150568": "AMFI"
+  },
+  "fund_id": "F0133"
+ },
+ {
   "fund_name": "WhiteOak Capital Flexi Cap Fund",
   "amc": "WhiteOak Capital Mutual Fund",
   "group": "Equity",
@@ -10023,6 +9915,24 @@
    "153238": "AMFI"
   },
   "fund_id": "F0252"
+ },
+ {
+  "fund_name": "Sundaram Large Cap Fund ( Formerly Know as Sundaram Blue Chip Fund)",
+  "amc": "Sundaram Mutual Fund",
+  "group": "Equity",
+  "category": "Large Cap",
+  "amfi_category": "Equity Schemes - Large Cap Fund",
+  "regular_codes": [
+   "148504"
+  ],
+  "direct_codes": [
+   "148507"
+  ],
+  "label_source": {
+   "148507": "AMFI",
+   "148504": "AMFI"
+  },
+  "fund_id": "F0160"
  },
  {
   "fund_name": "WhiteOak Capital Large Cap Fund",
@@ -12167,6 +12077,60 @@
    "152587": "AMFI"
   },
   "fund_id": "F1105"
+ },
+ {
+  "fund_name": "Sundaram Business Cycle Fund",
+  "amc": "Sundaram Mutual Fund",
+  "group": "Equity",
+  "category": "Sectoral / Thematic",
+  "amfi_category": "Equity Schemes - Thematic Fund",
+  "regular_codes": [
+   "152678"
+  ],
+  "direct_codes": [
+   "152677"
+  ],
+  "label_source": {
+   "152677": "AMFI",
+   "152678": "AMFI"
+  },
+  "fund_id": "F0939"
+ },
+ {
+  "fund_name": "Sundaram Multi-Factor Fund",
+  "amc": "Sundaram Mutual Fund",
+  "group": "Equity",
+  "category": "Sectoral / Thematic",
+  "amfi_category": "Equity Schemes - Thematic Fund",
+  "regular_codes": [
+   "153667"
+  ],
+  "direct_codes": [
+   "153669"
+  ],
+  "label_source": {
+   "153669": "AMFI",
+   "153667": "AMFI"
+  },
+  "fund_id": "F0943"
+ },
+ {
+  "fund_name": "Sundaram Services Fund",
+  "amc": "Sundaram Mutual Fund",
+  "group": "Equity",
+  "category": "Sectoral / Thematic",
+  "amfi_category": "Equity Schemes - Thematic Fund",
+  "regular_codes": [
+   "144838"
+  ],
+  "direct_codes": [
+   "144835"
+  ],
+  "label_source": {
+   "144835": "AMFI",
+   "144838": "AMFI"
+  },
+  "fund_id": "F0944"
  },
  {
   "fund_name": "UTI - India Consumer Fund",
@@ -15574,24 +15538,6 @@
   "fund_id": "F0391"
  },
  {
-  "fund_name": "Sundaram Multi Asset Allocation Fund",
-  "amc": "Sundaram Mutual Fund",
-  "group": "Hybrid",
-  "category": "Multi Asset Allocation",
-  "amfi_category": "Hybrid Scheme - Multi Asset Allocation",
-  "regular_codes": [
-   "152311"
-  ],
-  "direct_codes": [
-   "152314"
-  ],
-  "label_source": {
-   "152314": "AMFI",
-   "152311": "AMFI"
-  },
-  "fund_id": "F0392"
- },
- {
   "fund_name": "Tata Multi Asset Allocation Fund",
   "amc": "Tata Mutual Fund",
   "group": "Hybrid",
@@ -17339,6 +17285,24 @@
    "152052": "AMFI"
   },
   "fund_id": "F0485"
+ },
+ {
+  "fund_name": "Sundaram Multi Asset Allocation Fund",
+  "amc": "Sundaram Mutual Fund",
+  "group": "Hybrid",
+  "category": "Multi Asset Allocation",
+  "amfi_category": "Hybrid Schemes - Multi Asset Allocation Fund",
+  "regular_codes": [
+   "152311"
+  ],
+  "direct_codes": [
+   "152314"
+  ],
+  "label_source": {
+   "152314": "AMFI",
+   "152311": "AMFI"
+  },
+  "fund_id": "F0392"
  },
  {
   "fund_name": "UTI Multi Asset Allocation Fund",
@@ -20184,6 +20148,24 @@
   "fund_id": "F0636"
  },
  {
+  "fund_name": "Sundaram Money Market Fund",
+  "amc": "Sundaram Mutual Fund",
+  "group": "Debt",
+  "category": "Money Market",
+  "amfi_category": "Income/Debt Oriented Schemes - Money Market Fund",
+  "regular_codes": [
+   "145042"
+  ],
+  "direct_codes": [
+   "145050"
+  ],
+  "label_source": {
+   "145050": "AMFI",
+   "145042": "AMFI"
+  },
+  "fund_id": "F0076"
+ },
+ {
   "fund_name": "360 ONE Overnight Fund",
   "amc": "360 ONE Mutual Fund",
   "group": "Debt",
@@ -20520,6 +20502,24 @@
    "154399": "AMFI"
   },
   "fund_id": "F0653"
+ },
+ {
+  "fund_name": "Sundaram Overnight Fund",
+  "amc": "Sundaram Mutual Fund",
+  "group": "Debt",
+  "category": "Overnight",
+  "amfi_category": "Income/Debt Oriented Schemes - Overnight Fund",
+  "regular_codes": [
+   "146959"
+  ],
+  "direct_codes": [
+   "146963"
+  ],
+  "label_source": {
+   "146963": "AMFI",
+   "146959": "AMFI"
+  },
+  "fund_id": "F0098"
  },
  {
   "fund_name": "Zerodha CASE Overnight Fund",
@@ -26798,24 +26798,6 @@
    "150873": "AMFI"
   },
   "fund_id": "F1477"
- },
- {
-  "fund_name": "BANDHAN CRISIL IBX 90:10 SDL PLUS GILT - NOV 2026 INDEX FUND",
-  "amc": "Bandhan Mutual Fund",
-  "group": "Passive",
-  "category": "Index Fund - Other",
-  "amfi_category": "Other Scheme - Index Funds",
-  "regular_codes": [
-   "150869"
-  ],
-  "direct_codes": [
-   "150868"
-  ],
-  "label_source": {
-   "150868": "AMFI",
-   "150869": "AMFI"
-  },
-  "fund_id": "F1478"
  },
  {
   "fund_name": "BANDHAN CRISIL IBX 90:10 SDL PLUS GILT - SEPTEMBER 2027 INDEX FUND",
