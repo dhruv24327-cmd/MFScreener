@@ -22006,6 +22006,42 @@
   "fund_id": "F1212"
  },
  {
+  "fund_name": "JioBlackRock CRISIL-IBX AAA Financial Services Index - Sep 2027 Fund",
+  "amc": "Jio BlackRock Mutual Fund",
+  "group": "Passive",
+  "category": "Index Fund - Debt",
+  "amfi_category": "Index Funds - Debt Funds",
+  "regular_codes": [
+   "154965"
+  ],
+  "direct_codes": [
+   "154966"
+  ],
+  "label_source": {
+   "154966": "AMFI",
+   "154965": "AMFI"
+  },
+  "fund_id": "F1781"
+ },
+ {
+  "fund_name": "JioBlackRock CRISIL-IBX AAA NBFC Index - Jun 2027 Fund",
+  "amc": "Jio BlackRock Mutual Fund",
+  "group": "Passive",
+  "category": "Index Fund - Debt",
+  "amfi_category": "Index Funds - Debt Funds",
+  "regular_codes": [
+   "154963"
+  ],
+  "direct_codes": [
+   "154964"
+  ],
+  "label_source": {
+   "154964": "AMFI",
+   "154963": "AMFI"
+  },
+  "fund_id": "F1782"
+ },
+ {
   "fund_name": "JioBlackRock Nifty 8-13 yr G-Sec Index Fund",
   "amc": "Jio BlackRock Mutual Fund",
   "group": "Passive",
