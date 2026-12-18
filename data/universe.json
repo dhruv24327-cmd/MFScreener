@@ -13591,6 +13591,24 @@
   "fund_id": "F1186"
  },
  {
+  "fund_name": "quant Diversified Equity All Cap Active FOF",
+  "amc": "quant Mutual Fund",
+  "group": "Fund of Funds",
+  "category": "FoF - Domestic",
+  "amfi_category": "Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)",
+  "regular_codes": [
+   "154970"
+  ],
+  "direct_codes": [
+   "154969"
+  ],
+  "label_source": {
+   "154969": "AMFI",
+   "154970": "AMFI"
+  },
+  "fund_id": "F1783"
+ },
+ {
   "fund_name": "quant Income Plus Arbitrage Active FOF",
   "amc": "quant Mutual Fund",
   "group": "Fund of Funds",
@@ -16527,6 +16545,24 @@
    "152076": "AMFI"
   },
   "fund_id": "F0446"
+ },
+ {
+  "fund_name": "Baroda BNP Paribas Balanced Hybrid Fund",
+  "amc": "Baroda BNP Paribas Mutual Fund",
+  "group": "Hybrid",
+  "category": "Balanced Hybrid",
+  "amfi_category": "Hybrid Schemes - Balanced Hybrid Fund",
+  "regular_codes": [
+   "154906"
+  ],
+  "direct_codes": [
+   "154904"
+  ],
+  "label_source": {
+   "154904": "AMFI",
+   "154906": "AMFI"
+  },
+  "fund_id": "F1784"
  },
  {
   "fund_name": "SBI Balanced Hybrid Fund",
