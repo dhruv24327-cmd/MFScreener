@@ -8547,6 +8547,24 @@
   "fund_id": "F0984"
  },
  {
+  "fund_name": "Mirae Asset Contra Fund",
+  "amc": "Mirae Asset Mutual Fund",
+  "group": "Equity",
+  "category": "Contra",
+  "amfi_category": "Equity Schemes - Contra Fund",
+  "regular_codes": [
+   "154924"
+  ],
+  "direct_codes": [
+   "154921"
+  ],
+  "label_source": {
+   "154921": "AMFI",
+   "154924": "AMFI"
+  },
+  "fund_id": "F1785"
+ },
+ {
   "fund_name": "ICICI Prudential Dividend Yield Fund",
   "amc": "ICICI Prudential Mutual Fund",
   "group": "Equity",
