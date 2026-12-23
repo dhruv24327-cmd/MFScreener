@@ -8565,6 +8565,24 @@
   "fund_id": "F1785"
  },
  {
+  "fund_name": "WhiteOak Capital Contra Fund",
+  "amc": "WhiteOak Capital Mutual Fund",
+  "group": "Equity",
+  "category": "Contra",
+  "amfi_category": "Equity Schemes - Contra Fund",
+  "regular_codes": [
+   "154912"
+  ],
+  "direct_codes": [
+   "154911"
+  ],
+  "label_source": {
+   "154911": "AMFI",
+   "154912": "AMFI"
+  },
+  "fund_id": "F1786"
+ },
+ {
   "fund_name": "ICICI Prudential Dividend Yield Fund",
   "amc": "ICICI Prudential Mutual Fund",
   "group": "Equity",
@@ -16511,6 +16529,24 @@
   "fund_id": "F0443"
  },
  {
+  "fund_name": "TRUSTMF BALANCED ADVANTAGE FUND",
+  "amc": "Trust Mutual Fund",
+  "group": "Hybrid",
+  "category": "Balanced Advantage / DAA",
+  "amfi_category": "Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation",
+  "regular_codes": [
+   "154945"
+  ],
+  "direct_codes": [
+   "154944"
+  ],
+  "label_source": {
+   "154944": "AMFI",
+   "154945": "AMFI"
+  },
+  "fund_id": "F1787"
+ },
+ {
   "fund_name": "UTI Balanced Advantage Fund",
   "amc": "UTI Mutual Fund",
   "group": "Hybrid",
@@ -22741,6 +22777,24 @@
   "fund_id": "F1247"
  },
  {
+  "fund_name": "Axis Nifty LargeMidcap 250 Index Fund",
+  "amc": "Axis Mutual Fund",
+  "group": "Passive",
+  "category": "Index Fund - Equity",
+  "amfi_category": "Index Funds - Equity Funds",
+  "regular_codes": [
+   "154968"
+  ],
+  "direct_codes": [
+   "154967"
+  ],
+  "label_source": {
+   "154967": "AMFI",
+   "154968": "AMFI"
+  },
+  "fund_id": "F1788"
+ },
+ {
   "fund_name": "Axis Nifty Midcap 50 Index Fund",
   "amc": "Axis Mutual Fund",
   "group": "Passive",
@@ -23747,6 +23801,24 @@
    "153363": "AMFI"
   },
   "fund_id": "F1302"
+ },
+ {
+  "fund_name": "Nippon India Nifty India Defence Index Fund",
+  "amc": "Nippon India Mutual Fund",
+  "group": "Passive",
+  "category": "Index Fund - Equity",
+  "amfi_category": "Index Funds - Equity Funds",
+  "regular_codes": [
+   "154979"
+  ],
+  "direct_codes": [
+   "154978"
+  ],
+  "label_source": {
+   "154978": "AMFI",
+   "154979": "AMFI"
+  },
+  "fund_id": "F1789"
  },
  {
   "fund_name": "quant Nifty 100 Index Fund",
