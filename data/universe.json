@@ -9737,6 +9737,24 @@
   "fund_id": "F1031"
  },
  {
+  "fund_name": "Shriram Large & Mid Cap Fund",
+  "amc": "Shriram Mutual Fund",
+  "group": "Equity",
+  "category": "Large & Mid Cap",
+  "amfi_category": "Equity Schemes - Large & Mid Cap Fund",
+  "regular_codes": [
+   "154957"
+  ],
+  "direct_codes": [
+   "154956"
+  ],
+  "label_source": {
+   "154956": "AMFI",
+   "154957": "AMFI"
+  },
+  "fund_id": "F1790"
+ },
+ {
   "fund_name": "TRUSTMF LARGE & MIDCAP FUND",
   "amc": "Trust Mutual Fund",
   "group": "Equity",
@@ -24379,6 +24397,24 @@
   "fund_id": "F1333"
  },
  {
+  "fund_name": "Nippon India Life Cycle Fund 2036",
+  "amc": "Nippon India Mutual Fund",
+  "group": "Solution Oriented",
+  "category": "Life Cycle",
+  "amfi_category": "Life Cycle Funds - Life Cycle Fund with Maturity of 10 Years",
+  "regular_codes": [
+   "155006"
+  ],
+  "direct_codes": [
+   "155005"
+  ],
+  "label_source": {
+   "155005": "AMFI",
+   "155006": "AMFI"
+  },
+  "fund_id": "F1791"
+ },
+ {
   "fund_name": "Zerodha CASE Life Cycle Fund 2036",
   "amc": "Zerodha CASE Mutual Fund",
   "group": "Solution Oriented",
@@ -24425,6 +24461,24 @@
    "154437": "AMFI"
   },
   "fund_id": "F1336"
+ },
+ {
+  "fund_name": "Nippon India Life Cycle Fund 2051",
+  "amc": "Nippon India Mutual Fund",
+  "group": "Solution Oriented",
+  "category": "Life Cycle",
+  "amfi_category": "Life Cycle Funds - Life Cycle Fund with Maturity of 25 Years",
+  "regular_codes": [
+   "155010"
+  ],
+  "direct_codes": [
+   "155009"
+  ],
+  "label_source": {
+   "155009": "AMFI",
+   "155010": "AMFI"
+  },
+  "fund_id": "F1792"
  },
  {
   "fund_name": "Mirae Asset Life Cycle Fund 2056",
