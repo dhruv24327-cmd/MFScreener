@@ -13375,6 +13375,24 @@
   "fund_id": "F1171"
  },
  {
+  "fund_name": "Mirae Asset MSCI India Capital Markets Select ETF FOF",
+  "amc": "Mirae Asset Mutual Fund",
+  "group": "Fund of Funds",
+  "category": "FoF - Domestic",
+  "amfi_category": "Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic)",
+  "regular_codes": [
+   "155019"
+  ],
+  "direct_codes": [
+   "155020"
+  ],
+  "label_source": {
+   "155019": "AMFI",
+   "155020": "AMFI"
+  },
+  "fund_id": "F1793"
+ },
+ {
   "fund_name": "Mirae Asset Multi Factor Passive FOF",
   "amc": "Mirae Asset Mutual Fund",
   "group": "Fund of Funds",
@@ -23495,6 +23513,24 @@
    "154756": "AMFI"
   },
   "fund_id": "F1284"
+ },
+ {
+  "fund_name": "Kotak Nifty Infrastructure Index Fund",
+  "amc": "Kotak Mahindra Mutual Fund",
+  "group": "Passive",
+  "category": "Index Fund - Equity",
+  "amfi_category": "Index Funds - Equity Funds",
+  "regular_codes": [
+   "154995"
+  ],
+  "direct_codes": [
+   "154993"
+  ],
+  "label_source": {
+   "154993": "AMFI",
+   "154995": "AMFI"
+  },
+  "fund_id": "F1794"
  },
  {
   "fund_name": "Kotak Nifty Pharma Index Fund",
