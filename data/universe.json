@@ -16313,6 +16313,24 @@
   "fund_id": "F0429"
  },
  {
+  "fund_name": "Abakkus Dynamic Asset Allocation Fund",
+  "amc": "Abakkus Mutual Fund",
+  "group": "Hybrid",
+  "category": "Balanced Advantage / DAA",
+  "amfi_category": "Hybrid Schemes - Balanced Advantage Fund/ Dynamic Asset Allocation",
+  "regular_codes": [
+   "154877"
+  ],
+  "direct_codes": [
+   "154876"
+  ],
+  "label_source": {
+   "154876": "AMFI",
+   "154877": "AMFI"
+  },
+  "fund_id": "F1795"
+ },
+ {
   "fund_name": "Axis Balanced Advantage Fund",
   "amc": "Axis Mutual Fund",
   "group": "Hybrid",
