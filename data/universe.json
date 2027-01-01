@@ -1444,32 +1444,6 @@
   "fund_id": "F0083"
  },
  {
-  "fund_name": "BANK OF INDIA OVERNIGHT FUND",
-  "amc": "Bank of India Mutual Fund",
-  "group": "Debt",
-  "category": "Overnight",
-  "amfi_category": "Debt Scheme - Overnight Fund",
-  "regular_codes": [
-   "147936",
-   "149412",
-   "149414",
-   "149415",
-   "149413"
-  ],
-  "direct_codes": [
-   "147951"
-  ],
-  "label_source": {
-   "147951": "AMFI",
-   "147936": "AMFI",
-   "149412": "ISIN rule",
-   "149414": "ISIN rule",
-   "149415": "ISIN rule",
-   "149413": "ISIN rule"
-  },
-  "fund_id": "F0084"
- },
- {
   "fund_name": "DSP Overnight Fund",
   "amc": "DSP Mutual Fund",
   "group": "Debt",
@@ -2361,24 +2335,6 @@
   "fund_id": "F0749"
  },
  {
-  "fund_name": "Shriram ELSS Tax Saver Fund",
-  "amc": "Shriram Mutual Fund",
-  "group": "Equity",
-  "category": "ELSS",
-  "amfi_category": "Equity Scheme - ELSS",
-  "regular_codes": [
-   "145820"
-  ],
-  "direct_codes": [
-   "145819"
-  ],
-  "label_source": {
-   "145819": "AMFI",
-   "145820": "AMFI"
-  },
-  "fund_id": "F0750"
- },
- {
   "fund_name": "Sundaram ELSS Tax Saver Fund",
   "amc": "Sundaram Mutual Fund",
   "group": "Equity",
@@ -2827,24 +2783,6 @@
    "103215": "AMFI"
   },
   "fund_id": "F0131"
- },
- {
-  "fund_name": "Shriram Flexi Cap Fund",
-  "amc": "Shriram Mutual Fund",
-  "group": "Equity",
-  "category": "Flexi Cap",
-  "amfi_category": "Equity Scheme - Flexi Cap Fund",
-  "regular_codes": [
-   "144902"
-  ],
-  "direct_codes": [
-   "144905"
-  ],
-  "label_source": {
-   "144905": "AMFI",
-   "144902": "AMFI"
-  },
-  "fund_id": "F0132"
  },
  {
   "fund_name": "Tata Flexi Cap Fund",
@@ -7321,24 +7259,6 @@
   "fund_id": "F0937"
  },
  {
-  "fund_name": "Shriram Multi Sector Rotation Fund",
-  "amc": "Shriram Mutual Fund",
-  "group": "Equity",
-  "category": "Sectoral / Thematic",
-  "amfi_category": "Equity Scheme - Sectoral/ Thematic",
-  "regular_codes": [
-   "153077"
-  ],
-  "direct_codes": [
-   "153076"
-  ],
-  "label_source": {
-   "153076": "AMFI",
-   "153077": "AMFI"
-  },
-  "fund_id": "F0938"
- },
- {
   "fund_name": "Sundaram Consumption Fund (Formerly Known as Sundaram Rural and Consumption Fund)",
   "amc": "Sundaram Mutual Fund",
   "group": "Equity",
@@ -8511,6 +8431,24 @@
   "fund_id": "F0982"
  },
  {
+  "fund_name": "DSP Contra Fund",
+  "amc": "DSP Mutual Fund",
+  "group": "Equity",
+  "category": "Contra",
+  "amfi_category": "Equity Schemes - Contra Fund",
+  "regular_codes": [
+   "155001"
+  ],
+  "direct_codes": [
+   "154999"
+  ],
+  "label_source": {
+   "154999": "AMFI",
+   "155001": "AMFI"
+  },
+  "fund_id": "F1796"
+ },
+ {
   "fund_name": "ICICI Prudential Contra Fund",
   "amc": "ICICI Prudential Mutual Fund",
   "group": "Equity",
@@ -8981,6 +8919,24 @@
   "fund_id": "F1006"
  },
  {
+  "fund_name": "Shriram ELSS Tax Saver Fund",
+  "amc": "Shriram Mutual Fund",
+  "group": "Equity",
+  "category": "ELSS",
+  "amfi_category": "Equity Schemes - ELSS- Tax Saver Fund",
+  "regular_codes": [
+   "145820"
+  ],
+  "direct_codes": [
+   "145819"
+  ],
+  "label_source": {
+   "145819": "AMFI",
+   "145820": "AMFI"
+  },
+  "fund_id": "F0750"
+ },
+ {
   "fund_name": "Tata ELSS - Tax Saver Fund",
   "amc": "Tata Mutual Fund",
   "group": "Equity",
@@ -9285,6 +9241,24 @@
    "154516": "AMFI"
   },
   "fund_id": "F0241"
+ },
+ {
+  "fund_name": "Shriram Flexi Cap Fund",
+  "amc": "Shriram Mutual Fund",
+  "group": "Equity",
+  "category": "Flexi Cap",
+  "amfi_category": "Equity Schemes - Flexi Cap Fund",
+  "regular_codes": [
+   "144902"
+  ],
+  "direct_codes": [
+   "144905"
+  ],
+  "label_source": {
+   "144905": "AMFI",
+   "144902": "AMFI"
+  },
+  "fund_id": "F0132"
  },
  {
   "fund_name": "Sundaram Flexicap Fund",
@@ -11011,8 +10985,8 @@
    "151130"
   ],
   "label_source": {
-   "151130": "Groww label",
-   "151133": "Groww label"
+   "151130": "AMFI",
+   "151133": "AMFI"
   },
   "fund_id": "F0288"
  },
@@ -12133,6 +12107,24 @@
   "fund_id": "F1105"
  },
  {
+  "fund_name": "Shriram Multi Sector Rotation Fund",
+  "amc": "Shriram Mutual Fund",
+  "group": "Equity",
+  "category": "Sectoral / Thematic",
+  "amfi_category": "Equity Schemes - Thematic Fund",
+  "regular_codes": [
+   "153077"
+  ],
+  "direct_codes": [
+   "153076"
+  ],
+  "label_source": {
+   "153076": "AMFI",
+   "153077": "AMFI"
+  },
+  "fund_id": "F0938"
+ },
+ {
   "fund_name": "Sundaram Business Cycle Fund",
   "amc": "Sundaram Mutual Fund",
   "group": "Equity",
@@ -13063,8 +13055,8 @@
    "154661"
   ],
   "label_source": {
-   "154661": "Groww label",
-   "154662": "Groww label"
+   "154661": "AMFI",
+   "154662": "AMFI"
   },
   "fund_id": "F1154"
  },
@@ -14466,24 +14458,6 @@
    "153977": "AMFI"
   },
   "fund_id": "F0324"
- },
- {
-  "fund_name": "PGIM India Arbitrage Fund",
-  "amc": "PGIM India Mutual Fund",
-  "group": "Hybrid",
-  "category": "Arbitrage",
-  "amfi_category": "Hybrid Scheme - Arbitrage Fund",
-  "regular_codes": [
-   "138876"
-  ],
-  "direct_codes": [
-   "138875"
-  ],
-  "label_source": {
-   "138875": "Groww label",
-   "138876": "Groww label"
-  },
-  "fund_id": "F0325"
  },
  {
   "fund_name": "Parag Parikh Arbitrage Fund",
@@ -16208,6 +16182,24 @@
   "fund_id": "F0423"
  },
  {
+  "fund_name": "PGIM India Arbitrage Fund",
+  "amc": "PGIM India Mutual Fund",
+  "group": "Hybrid",
+  "category": "Arbitrage",
+  "amfi_category": "Hybrid Schemes - Arbitrage Fund",
+  "regular_codes": [
+   "138876"
+  ],
+  "direct_codes": [
+   "138875"
+  ],
+  "label_source": {
+   "138875": "AMFI",
+   "138876": "AMFI"
+  },
+  "fund_id": "F0325"
+ },
+ {
   "fund_name": "Samco Arbitrage Fund",
   "amc": "Samco Mutual Fund",
   "group": "Hybrid",
@@ -16703,8 +16695,8 @@
    "154628"
   ],
   "label_source": {
-   "154628": "Groww label",
-   "154630": "Groww label"
+   "154628": "AMFI",
+   "154630": "AMFI"
   },
   "fund_id": "F0448"
  },
@@ -20364,6 +20356,24 @@
   "fund_id": "F0082"
  },
  {
+  "fund_name": "BANK OF INDIA OVERNIGHT FUND",
+  "amc": "Bank of India Mutual Fund",
+  "group": "Debt",
+  "category": "Overnight",
+  "amfi_category": "Income/Debt Oriented Schemes - Overnight Fund",
+  "regular_codes": [
+   "147936"
+  ],
+  "direct_codes": [
+   "147951"
+  ],
+  "label_source": {
+   "147951": "AMFI",
+   "147936": "AMFI"
+  },
+  "fund_id": "F0084"
+ },
+ {
   "fund_name": "Baroda BNP Paribas Overnight Fund",
   "amc": "Baroda BNP Paribas Mutual Fund",
   "group": "Debt",
@@ -20846,8 +20856,8 @@
    "151067"
   ],
   "label_source": {
-   "151067": "Groww label",
-   "151065": "Groww label"
+   "151067": "AMFI",
+   "151065": "AMFI"
   },
   "fund_id": "F0663"
  },
@@ -21266,8 +21276,8 @@
    "147908"
   ],
   "label_source": {
-   "147908": "Groww label",
-   "147907": "Groww label"
+   "147908": "AMFI",
+   "147907": "AMFI"
   },
   "fund_id": "F0686"
  },
@@ -24445,8 +24455,8 @@
    "154578"
   ],
   "label_source": {
-   "154578": "Groww label",
-   "154577": "Groww label"
+   "154578": "AMFI",
+   "154577": "AMFI"
   },
   "fund_id": "F1333"
  },
@@ -24496,8 +24506,8 @@
    "154580"
   ],
   "label_source": {
-   "154580": "Groww label",
-   "154579": "Groww label"
+   "154580": "AMFI",
+   "154579": "AMFI"
   },
   "fund_id": "F1335"
  },
@@ -24565,8 +24575,8 @@
    "154564"
   ],
   "label_source": {
-   "154564": "Groww label",
-   "154563": "Groww label"
+   "154564": "AMFI",
+   "154563": "AMFI"
   },
   "fund_id": "F1338"
  },
